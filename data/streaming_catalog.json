@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T18:41:43Z",
+  "generated_at": "2026-11-30T23:24:07Z",
   "source": {
     "top10": "flixpatrol",
     "recently_added": "tmdb_discover"
@@ -35,16 +35,16 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338930,
-              "title": "Always on Call",
-              "release_date": "2026-11-26",
-              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
+              "tmdb_id": 312580,
+              "title": "The Grim Lover",
+              "release_date": "2026-11-28",
+              "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+              "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg"
             },
             {
               "media_type": "movie",
@@ -56,11 +56,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 326247,
-              "title": "Fool Night",
+              "tmdb_id": 338930,
+              "title": "Always on Call",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
             },
             {
               "media_type": "movie",
@@ -72,11 +72,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 313701,
-              "title": "A Filipino Christmas",
+              "tmdb_id": 326247,
+              "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
+              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
               "media_type": "movie",
@@ -88,11 +88,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302837,
-              "title": "Toos: The Van der Valk Kidnapping",
+              "tmdb_id": 313701,
+              "title": "A Filipino Christmas",
               "release_date": "2026-11-26",
-              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
-              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
+              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
             },
             {
               "media_type": "movie",
@@ -104,11 +104,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343634,
-              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-              "release_date": "2026-11-25",
-              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
+              "tmdb_id": 302837,
+              "title": "Toos: The Van der Valk Kidnapping",
+              "release_date": "2026-11-26",
+              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
             },
             {
               "media_type": "movie",
@@ -120,11 +120,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340615,
-              "title": "The Trials of Karen Read",
-              "release_date": "2026-11-23",
-              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+              "tmdb_id": 343634,
+              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+              "release_date": "2026-11-25",
+              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
             },
             {
               "media_type": "movie",
@@ -136,11 +136,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 300523,
-              "title": "The Blue Road",
-              "release_date": "2026-11-20",
-              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+              "tmdb_id": 340615,
+              "title": "The Trials of Karen Read",
+              "release_date": "2026-11-23",
+              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
             },
             {
               "media_type": "movie",
@@ -152,11 +152,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 308007,
-              "title": "The Altruists",
-              "release_date": "2026-11-19",
-              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
+              "tmdb_id": 300523,
+              "title": "The Blue Road",
+              "release_date": "2026-11-20",
+              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
             },
             {
               "media_type": "movie",
@@ -168,11 +168,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340280,
-              "title": "Gordon",
-              "release_date": "2026-11-18",
-              "poster_path": "/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-              "backdrop_path": "/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg"
+              "tmdb_id": 308007,
+              "title": "The Altruists",
+              "release_date": "2026-11-19",
+              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
             }
           ]
         },
@@ -206,11 +206,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338930,
-              "title": "Always on Call",
-              "release_date": "2026-11-26",
-              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
+              "tmdb_id": 312580,
+              "title": "The Grim Lover",
+              "release_date": "2026-11-28",
+              "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+              "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg"
             },
             {
               "media_type": "movie",
@@ -222,11 +222,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 326247,
-              "title": "Fool Night",
+              "tmdb_id": 338930,
+              "title": "Always on Call",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
             },
             {
               "media_type": "movie",
@@ -238,11 +238,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 313701,
-              "title": "A Filipino Christmas",
+              "tmdb_id": 326247,
+              "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
+              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
               "media_type": "movie",
@@ -254,11 +254,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302837,
-              "title": "Toos: The Van der Valk Kidnapping",
+              "tmdb_id": 313701,
+              "title": "A Filipino Christmas",
               "release_date": "2026-11-26",
-              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
-              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
+              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
             },
             {
               "media_type": "movie",
@@ -270,11 +270,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343634,
-              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-              "release_date": "2026-11-25",
-              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
+              "tmdb_id": 302837,
+              "title": "Toos: The Van der Valk Kidnapping",
+              "release_date": "2026-11-26",
+              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
             },
             {
               "media_type": "movie",
@@ -286,11 +286,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340615,
-              "title": "The Trials of Karen Read",
-              "release_date": "2026-11-23",
-              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+              "tmdb_id": 343634,
+              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+              "release_date": "2026-11-25",
+              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
             },
             {
               "media_type": "movie",
@@ -302,11 +302,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 300523,
-              "title": "The Blue Road",
-              "release_date": "2026-11-20",
-              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+              "tmdb_id": 340615,
+              "title": "The Trials of Karen Read",
+              "release_date": "2026-11-23",
+              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
             },
             {
               "media_type": "movie",
@@ -318,11 +318,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 308007,
-              "title": "The Altruists",
-              "release_date": "2026-11-19",
-              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
+              "tmdb_id": 300523,
+              "title": "The Blue Road",
+              "release_date": "2026-11-20",
+              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
             },
             {
               "media_type": "movie",
@@ -334,11 +334,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340280,
-              "title": "Gordon",
-              "release_date": "2026-11-18",
-              "poster_path": "/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-              "backdrop_path": "/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg"
+              "tmdb_id": 308007,
+              "title": "The Altruists",
+              "release_date": "2026-11-19",
+              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
             }
           ]
         },
@@ -367,16 +367,16 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338930,
-              "title": "Always on Call",
-              "release_date": "2026-11-26",
-              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
+              "tmdb_id": 312580,
+              "title": "The Grim Lover",
+              "release_date": "2026-11-28",
+              "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+              "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg"
             },
             {
               "media_type": "movie",
@@ -388,11 +388,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 326247,
-              "title": "Fool Night",
+              "tmdb_id": 338930,
+              "title": "Always on Call",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
             },
             {
               "media_type": "movie",
@@ -404,11 +404,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 313701,
-              "title": "A Filipino Christmas",
+              "tmdb_id": 326247,
+              "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
+              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
               "media_type": "movie",
@@ -420,11 +420,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302837,
-              "title": "Toos: The Van der Valk Kidnapping",
+              "tmdb_id": 313701,
+              "title": "A Filipino Christmas",
               "release_date": "2026-11-26",
-              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
-              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
+              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
             },
             {
               "media_type": "movie",
@@ -436,11 +436,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343634,
-              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-              "release_date": "2026-11-25",
-              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
+              "tmdb_id": 302837,
+              "title": "Toos: The Van der Valk Kidnapping",
+              "release_date": "2026-11-26",
+              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
             },
             {
               "media_type": "movie",
@@ -452,11 +452,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340615,
-              "title": "The Trials of Karen Read",
-              "release_date": "2026-11-23",
-              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+              "tmdb_id": 343634,
+              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+              "release_date": "2026-11-25",
+              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
             },
             {
               "media_type": "movie",
@@ -468,11 +468,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 300523,
-              "title": "The Blue Road",
-              "release_date": "2026-11-20",
-              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+              "tmdb_id": 340615,
+              "title": "The Trials of Karen Read",
+              "release_date": "2026-11-23",
+              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
             },
             {
               "media_type": "movie",
@@ -484,11 +484,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 308007,
-              "title": "The Altruists",
-              "release_date": "2026-11-19",
-              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
+              "tmdb_id": 300523,
+              "title": "The Blue Road",
+              "release_date": "2026-11-20",
+              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
             },
             {
               "media_type": "movie",
@@ -500,11 +500,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340280,
-              "title": "Gordon",
-              "release_date": "2026-11-18",
-              "poster_path": "/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-              "backdrop_path": "/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg"
+              "tmdb_id": 308007,
+              "title": "The Altruists",
+              "release_date": "2026-11-19",
+              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
             }
           ]
         },
@@ -573,7 +573,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -704,11 +704,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338930,
-              "title": "Always on Call",
-              "release_date": "2026-11-26",
-              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
+              "tmdb_id": 312580,
+              "title": "The Grim Lover",
+              "release_date": "2026-11-28",
+              "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+              "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg"
             },
             {
               "media_type": "movie",
@@ -720,11 +720,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 326247,
-              "title": "Fool Night",
+              "tmdb_id": 338930,
+              "title": "Always on Call",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
             },
             {
               "media_type": "movie",
@@ -736,11 +736,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 313701,
-              "title": "A Filipino Christmas",
+              "tmdb_id": 326247,
+              "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
+              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
               "media_type": "movie",
@@ -752,11 +752,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302837,
-              "title": "Toos: The Van der Valk Kidnapping",
+              "tmdb_id": 313701,
+              "title": "A Filipino Christmas",
               "release_date": "2026-11-26",
-              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
-              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
+              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
             },
             {
               "media_type": "movie",
@@ -768,11 +768,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343634,
-              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-              "release_date": "2026-11-25",
-              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
+              "tmdb_id": 302837,
+              "title": "Toos: The Van der Valk Kidnapping",
+              "release_date": "2026-11-26",
+              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
             },
             {
               "media_type": "movie",
@@ -784,11 +784,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340615,
-              "title": "The Trials of Karen Read",
-              "release_date": "2026-11-23",
-              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+              "tmdb_id": 343634,
+              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+              "release_date": "2026-11-25",
+              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
             },
             {
               "media_type": "movie",
@@ -800,11 +800,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 300523,
-              "title": "The Blue Road",
-              "release_date": "2026-11-20",
-              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+              "tmdb_id": 340615,
+              "title": "The Trials of Karen Read",
+              "release_date": "2026-11-23",
+              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
             },
             {
               "media_type": "movie",
@@ -816,11 +816,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 308007,
-              "title": "The Altruists",
-              "release_date": "2026-11-19",
-              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
+              "tmdb_id": 300523,
+              "title": "The Blue Road",
+              "release_date": "2026-11-20",
+              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
             },
             {
               "media_type": "movie",
@@ -832,11 +832,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340280,
-              "title": "Gordon",
-              "release_date": "2026-11-18",
-              "poster_path": "/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-              "backdrop_path": "/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg"
+              "tmdb_id": 308007,
+              "title": "The Altruists",
+              "release_date": "2026-11-19",
+              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
             }
           ]
         },
@@ -849,7 +849,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -905,7 +905,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -1031,7 +1031,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -1055,7 +1055,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -1181,7 +1181,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -1221,7 +1221,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -1387,7 +1387,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -1513,7 +1513,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -1553,7 +1553,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -1700,11 +1700,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338930,
-              "title": "Always on Call",
-              "release_date": "2026-11-26",
-              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
+              "tmdb_id": 312580,
+              "title": "The Grim Lover",
+              "release_date": "2026-11-28",
+              "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+              "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg"
             },
             {
               "media_type": "movie",
@@ -1716,11 +1716,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 326247,
-              "title": "Fool Night",
+              "tmdb_id": 338930,
+              "title": "Always on Call",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
             },
             {
               "media_type": "movie",
@@ -1732,11 +1732,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 313701,
-              "title": "A Filipino Christmas",
+              "tmdb_id": 326247,
+              "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
+              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
               "media_type": "movie",
@@ -1748,11 +1748,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302837,
-              "title": "Toos: The Van der Valk Kidnapping",
+              "tmdb_id": 313701,
+              "title": "A Filipino Christmas",
               "release_date": "2026-11-26",
-              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
-              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
+              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
             },
             {
               "media_type": "movie",
@@ -1764,11 +1764,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343634,
-              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-              "release_date": "2026-11-25",
-              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
+              "tmdb_id": 302837,
+              "title": "Toos: The Van der Valk Kidnapping",
+              "release_date": "2026-11-26",
+              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
             },
             {
               "media_type": "movie",
@@ -1780,11 +1780,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340615,
-              "title": "The Trials of Karen Read",
-              "release_date": "2026-11-23",
-              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+              "tmdb_id": 343634,
+              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+              "release_date": "2026-11-25",
+              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
             },
             {
               "media_type": "movie",
@@ -1796,11 +1796,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 300523,
-              "title": "The Blue Road",
-              "release_date": "2026-11-20",
-              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+              "tmdb_id": 340615,
+              "title": "The Trials of Karen Read",
+              "release_date": "2026-11-23",
+              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
             },
             {
               "media_type": "movie",
@@ -1812,11 +1812,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 308007,
-              "title": "The Altruists",
-              "release_date": "2026-11-19",
-              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
+              "tmdb_id": 300523,
+              "title": "The Blue Road",
+              "release_date": "2026-11-20",
+              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
             },
             {
               "media_type": "movie",
@@ -1828,11 +1828,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340280,
-              "title": "Gordon",
-              "release_date": "2026-11-18",
-              "poster_path": "/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-              "backdrop_path": "/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg"
+              "tmdb_id": 308007,
+              "title": "The Altruists",
+              "release_date": "2026-11-19",
+              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
             }
           ]
         },
@@ -1845,7 +1845,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -1885,7 +1885,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -2011,7 +2011,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -2051,7 +2051,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -2217,7 +2217,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -2383,7 +2383,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -2509,7 +2509,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -2565,7 +2565,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -2696,11 +2696,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338930,
-              "title": "Always on Call",
-              "release_date": "2026-11-26",
-              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
+              "tmdb_id": 312580,
+              "title": "The Grim Lover",
+              "release_date": "2026-11-28",
+              "poster_path": "/5ARBcafMlo1UKBRxuKpJxLbkIEb.jpg",
+              "backdrop_path": "/98L0xJ6UAj8E9TsE3Bb0FYIQk6F.jpg"
             },
             {
               "media_type": "movie",
@@ -2712,11 +2712,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 326247,
-              "title": "Fool Night",
+              "tmdb_id": 338930,
+              "title": "Always on Call",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+              "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+              "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg"
             },
             {
               "media_type": "movie",
@@ -2728,11 +2728,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 313701,
-              "title": "A Filipino Christmas",
+              "tmdb_id": 326247,
+              "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
+              "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
               "media_type": "movie",
@@ -2744,11 +2744,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302837,
-              "title": "Toos: The Van der Valk Kidnapping",
+              "tmdb_id": 313701,
+              "title": "A Filipino Christmas",
               "release_date": "2026-11-26",
-              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
-              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
+              "poster_path": "/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
+              "backdrop_path": "/f4ocST2EI5HDUPVB2FyQ7pkk7Ns.jpg"
             },
             {
               "media_type": "movie",
@@ -2760,11 +2760,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343634,
-              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
-              "release_date": "2026-11-25",
-              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
-              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
+              "tmdb_id": 302837,
+              "title": "Toos: The Van der Valk Kidnapping",
+              "release_date": "2026-11-26",
+              "poster_path": "/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+              "backdrop_path": "/6k5dug3eriqHf1kgJeLHXrfBROc.jpg"
             },
             {
               "media_type": "movie",
@@ -2776,11 +2776,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340615,
-              "title": "The Trials of Karen Read",
-              "release_date": "2026-11-23",
-              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+              "tmdb_id": 343634,
+              "title": "Picturelogue \uff5eEscape From Oogiri Labyrinth\uff5e",
+              "release_date": "2026-11-25",
+              "poster_path": "/1y5QobUcGzCZuaEk4iAf06C8wXW.jpg",
+              "backdrop_path": "/ytrFcr88F7HgHmLWoFySFbNY5Bs.jpg"
             },
             {
               "media_type": "movie",
@@ -2792,11 +2792,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 300523,
-              "title": "The Blue Road",
-              "release_date": "2026-11-20",
-              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+              "tmdb_id": 340615,
+              "title": "The Trials of Karen Read",
+              "release_date": "2026-11-23",
+              "poster_path": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+              "backdrop_path": "/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
             },
             {
               "media_type": "movie",
@@ -2808,11 +2808,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 308007,
-              "title": "The Altruists",
-              "release_date": "2026-11-19",
-              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
+              "tmdb_id": 300523,
+              "title": "The Blue Road",
+              "release_date": "2026-11-20",
+              "poster_path": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+              "backdrop_path": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
             },
             {
               "media_type": "movie",
@@ -2824,11 +2824,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340280,
-              "title": "Gordon",
-              "release_date": "2026-11-18",
-              "poster_path": "/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-              "backdrop_path": "/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg"
+              "tmdb_id": 308007,
+              "title": "The Altruists",
+              "release_date": "2026-11-19",
+              "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+              "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg"
             }
           ]
         },
@@ -2897,7 +2897,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -3007,7 +3007,7 @@
               "tmdb_id": 1480665,
               "title": "The Hunchback, Soul of Paris",
               "release_date": "2026-11-27",
-              "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+              "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
               "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
             },
             {
@@ -3063,7 +3063,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -3229,7 +3229,7 @@
               "tmdb_id": 326247,
               "title": "Fool Night",
               "release_date": "2026-11-26",
-              "poster_path": "/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+              "poster_path": "/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
               "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
             },
             {
@@ -3251,7 +3251,7 @@
             {
               "media_type": "movie",
               "tmdb_id": 1496785,
-              "title": "Aadarsha Kutumbam House No: 47 - AK47",
+              "title": "Aadarsha Kutumbam House No 47",
               "release_date": "2026-10-30",
               "poster_path": "/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
               "backdrop_path": "/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg"
@@ -3317,8 +3317,8 @@
               "tmdb_id": 1606527,
               "title": "418",
               "release_date": "2026-10-22",
-              "poster_path": "/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
-              "backdrop_path": "/nJjd0EHP5VPWTdGsere75SaSY4j.jpg"
+              "poster_path": "/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+              "backdrop_path": "/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4107,7 +4107,7 @@
               "title": "Disney Adventure: Charting a New Course",
               "release_date": "2026-11-28",
               "poster_path": "/iVZrSAPYzIzv25f3oKarOsCaG4V.jpg",
-              "backdrop_path": ""
+              "backdrop_path": "/kH479S3dtN82lhlI5llVxy2qASs.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5099,11 +5099,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1826442,
-              "title": "Expedition: Saving Our Seas",
-              "release_date": "2026-11-14",
-              "poster_path": "/gvDT4GGE04bknYuT4dcni9TrLi4.jpg",
-              "backdrop_path": "/hObUQ27znUjR5muP8rXR19lCuyF.jpg"
+              "tmdb_id": 1596314,
+              "title": "Give Me the Ball!",
+              "release_date": "2026-11-23",
+              "poster_path": "/3c676NigenwRlT1VmW3do9IU5Hd.jpg",
+              "backdrop_path": "/3E7yiIPQDEETOBVYDzVDgbnUM0.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5115,11 +5115,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1716604,
-              "title": "A Proud Family Wizmas",
+              "tmdb_id": 1826442,
+              "title": "Expedition: Saving Our Seas",
               "release_date": "2026-11-14",
-              "poster_path": "/11wLgcyi1712tk891oqT1SblmAY.jpg",
-              "backdrop_path": "/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg"
+              "poster_path": "/gvDT4GGE04bknYuT4dcni9TrLi4.jpg",
+              "backdrop_path": "/hObUQ27znUjR5muP8rXR19lCuyF.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5131,11 +5131,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1750432,
-              "title": "Spidey and the Avengers: Halloween Team-Up!",
-              "release_date": "2026-09-25",
-              "poster_path": "/hPucpn2pmszkcqRVHmrlUYK0PtG.jpg",
-              "backdrop_path": "/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg"
+              "tmdb_id": 1716604,
+              "title": "A Proud Family Wizmas",
+              "release_date": "2026-11-14",
+              "poster_path": "/11wLgcyi1712tk891oqT1SblmAY.jpg",
+              "backdrop_path": "/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5147,11 +5147,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1770842,
-              "title": "Max vs 100",
-              "release_date": "2026-09-16",
-              "poster_path": "/mHbOZIrkSkoxpKLGfk1577GjRPb.jpg",
-              "backdrop_path": "/7PLe3tUKYxm8HlnME3LQbF8Wab4.jpg"
+              "tmdb_id": 1750432,
+              "title": "Spidey and the Avengers: Halloween Team-Up!",
+              "release_date": "2026-09-25",
+              "poster_path": "/hPucpn2pmszkcqRVHmrlUYK0PtG.jpg",
+              "backdrop_path": "/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5163,11 +5163,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1447853,
-              "title": "Oasis: Don't Look Back in Anger",
-              "release_date": "2026-09-10",
-              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
+              "tmdb_id": 1770842,
+              "title": "Max vs 100",
+              "release_date": "2026-09-16",
+              "poster_path": "/mHbOZIrkSkoxpKLGfk1577GjRPb.jpg",
+              "backdrop_path": "/7PLe3tUKYxm8HlnME3LQbF8Wab4.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5179,11 +5179,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1731694,
-              "title": "LEGO Star Wars: The Mandalorian",
-              "release_date": "2026-09-02",
-              "poster_path": "/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
-              "backdrop_path": "/upecGaCuQOIbSpdz85mrJ395UMg.jpg"
+              "tmdb_id": 1447853,
+              "title": "Oasis: Don't Look Back in Anger",
+              "release_date": "2026-09-10",
+              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5195,11 +5195,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1729723,
-              "title": "Yellow Mirror",
-              "release_date": "2026-08-26",
-              "poster_path": "/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
-              "backdrop_path": "/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg"
+              "tmdb_id": 1731694,
+              "title": "LEGO Star Wars: The Mandalorian",
+              "release_date": "2026-09-02",
+              "poster_path": "/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
+              "backdrop_path": "/upecGaCuQOIbSpdz85mrJ395UMg.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5211,11 +5211,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1732625,
-              "title": "LEGO Disney Princess: Magical Mayhem",
-              "release_date": "2026-08-21",
-              "poster_path": "/3tCKtHBq9LC5Vd8S1UHVocZDj0l.jpg",
-              "backdrop_path": "/kBrBcgdite6vpa6VkYEcjZuof7z.jpg"
+              "tmdb_id": 1729723,
+              "title": "Yellow Mirror",
+              "release_date": "2026-08-26",
+              "poster_path": "/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
+              "backdrop_path": "/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5227,11 +5227,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1493400,
-              "title": "Camp Rock 3",
-              "release_date": "2026-08-14",
-              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
-              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
+              "tmdb_id": 1732625,
+              "title": "LEGO Disney Princess: Magical Mayhem",
+              "release_date": "2026-08-21",
+              "poster_path": "/3tCKtHBq9LC5Vd8S1UHVocZDj0l.jpg",
+              "backdrop_path": "/kBrBcgdite6vpa6VkYEcjZuof7z.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6577,11 +6577,11 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1447853,
-              "title": "Oasis: Don't Look Back in Anger",
-              "release_date": "2026-09-10",
-              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
+              "tmdb_id": 1594516,
+              "title": "Holiday Ever After: A Disney World Wish Come True",
+              "release_date": "2026-11-29",
+              "poster_path": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+              "backdrop_path": "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6593,11 +6593,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1731694,
-              "title": "LEGO Star Wars: The Mandalorian",
-              "release_date": "2026-09-02",
-              "poster_path": "/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
-              "backdrop_path": "/upecGaCuQOIbSpdz85mrJ395UMg.jpg"
+              "tmdb_id": 1447853,
+              "title": "Oasis: Don't Look Back in Anger",
+              "release_date": "2026-09-10",
+              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6609,11 +6609,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1550338,
-              "title": "The Last Scene",
-              "release_date": "2026-08-28",
-              "poster_path": "/vQ69OZWDZ90ktHcW2Ku01ht4eis.jpg",
-              "backdrop_path": "/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg"
+              "tmdb_id": 1731694,
+              "title": "LEGO Star Wars: The Mandalorian",
+              "release_date": "2026-09-02",
+              "poster_path": "/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
+              "backdrop_path": "/upecGaCuQOIbSpdz85mrJ395UMg.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6625,11 +6625,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1493400,
-              "title": "Camp Rock 3",
-              "release_date": "2026-08-14",
-              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
-              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
+              "tmdb_id": 1550338,
+              "title": "The Last Scene",
+              "release_date": "2026-08-28",
+              "poster_path": "/vQ69OZWDZ90ktHcW2Ku01ht4eis.jpg",
+              "backdrop_path": "/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6641,11 +6641,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1728113,
-              "title": "KATSEYE: Wild Hearts",
-              "release_date": "2026-08-12",
-              "poster_path": "/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
-              "backdrop_path": "/sPU2cDhdlHFtAOQr5NUbzfkOYAf.jpg"
+              "tmdb_id": 1493400,
+              "title": "Camp Rock 3",
+              "release_date": "2026-08-14",
+              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
+              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6657,11 +6657,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 675871,
-              "title": "Super Troopers 3",
-              "release_date": "2026-11-05",
-              "poster_path": "/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-              "backdrop_path": "/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg"
+              "tmdb_id": 1728113,
+              "title": "KATSEYE: Wild Hearts",
+              "release_date": "2026-08-12",
+              "poster_path": "/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
+              "backdrop_path": "/sPU2cDhdlHFtAOQr5NUbzfkOYAf.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6673,11 +6673,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1307118,
-              "title": "Soulm8te",
-              "release_date": "2026-10-01",
-              "poster_path": "/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
-              "backdrop_path": "/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg"
+              "tmdb_id": 675871,
+              "title": "Super Troopers 3",
+              "release_date": "2026-11-05",
+              "poster_path": "/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+              "backdrop_path": "/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6689,11 +6689,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1318621,
-              "title": "Descendants: Wicked Wonderland",
-              "release_date": "2026-07-17",
-              "poster_path": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
-              "backdrop_path": "/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
+              "tmdb_id": 1307118,
+              "title": "Soulm8te",
+              "release_date": "2026-10-01",
+              "poster_path": "/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+              "backdrop_path": "/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6705,11 +6705,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1108427,
-              "title": "Moana",
-              "release_date": "2026-07-09",
-              "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
-              "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg"
+              "tmdb_id": 1318621,
+              "title": "Descendants: Wicked Wonderland",
+              "release_date": "2026-07-17",
+              "poster_path": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
+              "backdrop_path": "/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
             },
             {
               "media_type": "tvshow",
@@ -6721,11 +6721,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1723068,
-              "title": "Hammerhead Sharks Up Close with Bertie Gregory",
-              "release_date": "2026-07-05",
-              "poster_path": "/9qSoyXh55bRMYByBCMgIddcWJwO.jpg",
-              "backdrop_path": "/50rAhx0C6yo3jd4sINDZkcsyNnK.jpg"
+              "tmdb_id": 1108427,
+              "title": "Moana",
+              "release_date": "2026-07-09",
+              "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+              "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg"
             },
             {
               "media_type": "tvshow",

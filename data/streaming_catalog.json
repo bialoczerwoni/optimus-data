@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T18:43:36Z",
+  "generated_at": "2026-12-07T23:49:23Z",
   "source": {
     "top10": "flixpatrol",
     "recently_added": "tmdb_discover"
@@ -16,11 +16,11 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1386749,
-              "title": "The Perfect Christmas Date",
-              "release_date": "2025-12-06",
-              "poster_path": "/qoLCxXu3di0bHxwsTMxzcpRoq9s.jpg",
-              "backdrop_path": "/7MPeSTZk4xF7271i9coWyVbqfYZ.jpg"
+              "tmdb_id": 1860352,
+              "title": "Jagun Jagun 2 (War of Warriors)",
+              "release_date": "2026-12-04",
+              "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+              "backdrop_path": "/gXPoVs3wDi49QRhACNsGB8AMfFJ.jpg"
             },
             {
               "media_type": "tvshow",
@@ -32,11 +32,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1860352,
-              "title": "Jagun Jagun 2 (War of Warriors)",
+              "tmdb_id": 1824685,
+              "title": "Who Killed the Banker's Widow?",
               "release_date": "2026-12-04",
-              "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-              "backdrop_path": "/gXPoVs3wDi49QRhACNsGB8AMfFJ.jpg"
+              "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+              "backdrop_path": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg"
             },
             {
               "media_type": "tvshow",
@@ -48,11 +48,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1824685,
-              "title": "Who Killed the Banker's Widow?",
-              "release_date": "2026-12-04",
-              "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
-              "backdrop_path": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg"
+              "tmdb_id": 1818957,
+              "title": "Gianmarco Soresi: God Forbid",
+              "release_date": "2026-12-03",
+              "poster_path": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+              "backdrop_path": "/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg"
             },
             {
               "media_type": "tvshow",
@@ -64,22 +64,6 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1818957,
-              "title": "Gianmarco Soresi: God Forbid",
-              "release_date": "2026-12-03",
-              "poster_path": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-              "backdrop_path": "/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
-              "release_date": "2026-12-04",
-              "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-              "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
-            },
-            {
-              "media_type": "movie",
               "tmdb_id": 1780359,
               "title": "J\u00e3o: Tales from the Void",
               "release_date": "2026-12-03",
@@ -88,11 +72,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 233732,
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
+              "release_date": "2026-12-04",
+              "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+              "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
             },
             {
               "media_type": "movie",
@@ -104,11 +88,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
               "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -120,11 +104,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
               "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             },
             {
               "media_type": "movie",
@@ -136,11 +120,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 288672,
+              "title": "Pride and Prejudice",
+              "release_date": "2026-12-03",
+              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
             },
             {
               "media_type": "movie",
@@ -152,11 +136,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
+              "tmdb_id": 343798,
+              "title": "World War II: Behind Enemy Lines",
               "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
             },
             {
               "media_type": "movie",
@@ -165,6 +149,22 @@
               "release_date": "2026-12-02",
               "poster_path": "/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
               "backdrop_path": "/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 341091,
+              "title": "The Good Boss",
+              "release_date": "2026-12-02",
+              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
+              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1811599,
+              "title": "Tyson Fury",
+              "release_date": "2026-11-27",
+              "poster_path": "/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+              "backdrop_path": "/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg"
             },
             {
               "media_type": "tvshow",
@@ -239,7 +239,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -405,7 +405,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -571,7 +571,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -737,7 +737,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -903,7 +903,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1069,7 +1069,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1235,7 +1235,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1401,7 +1401,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1567,7 +1567,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1733,7 +1733,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1899,7 +1899,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -1958,7 +1958,7 @@
               "title": "UNABOMBER",
               "release_date": "2026-09-25",
               "poster_path": "/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-              "backdrop_path": "/58D9nalUYW5L5K0guw7hcpsEJBH.jpg"
+              "backdrop_path": "/fADahnU1BPuErlIcALx65eJdtQo.jpg"
             },
             {
               "media_type": "tvshow",
@@ -2065,7 +2065,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -2231,7 +2231,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -2397,7 +2397,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -2563,7 +2563,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -2729,7 +2729,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -2895,7 +2895,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -3061,7 +3061,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 233732,
-              "title": "Jo Bachay Hain Sang Samait Lo",
+              "title": "\u062c\u0648 \u0628\u0686\u06d2 \u06c1\u06cc\u06ba \u0633\u0646\u06af \u0633\u0645\u06cc\u0679 \u0644\u0648",
               "release_date": "2026-12-04",
               "poster_path": "/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
               "backdrop_path": "/tuReoldLccPYNMtG2vI9v0JKmhl.jpg"
@@ -3378,7 +3378,7 @@
               "title": "The Man with the Bag",
               "release_date": "2026-12-02",
               "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-              "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg"
+              "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3517,7 +3517,7 @@
               "title": "The Man with the Bag",
               "release_date": "2026-12-02",
               "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-              "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg"
+              "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3553,11 +3553,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 337600,
-              "title": "The Boy Who Stole Billions",
-              "release_date": "2026-11-30",
-              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
-              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
+              "tmdb_id": 344635,
+              "title": "Rust to Gold: Secret Supercar Vaults",
+              "release_date": "2026-12-03",
+              "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+              "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
             },
             {
               "media_type": "movie",
@@ -3569,11 +3569,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341492,
-              "title": "Alan Carr's Great Big Bucket List",
-              "release_date": "2026-11-27",
-              "poster_path": "/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
-              "backdrop_path": "/9GxDqW5YV23UnUeB9MYz3rueVW.jpg"
+              "tmdb_id": 337600,
+              "title": "The Boy Who Stole Billions",
+              "release_date": "2026-11-30",
+              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
             },
             {
               "media_type": "movie",
@@ -3585,11 +3585,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 310209,
-              "title": "Nine to Six",
-              "release_date": "2026-11-25",
-              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+              "tmdb_id": 341492,
+              "title": "Alan Carr's Great Big Bucket List",
+              "release_date": "2026-11-27",
+              "poster_path": "/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
+              "backdrop_path": "/9GxDqW5YV23UnUeB9MYz3rueVW.jpg"
             },
             {
               "media_type": "movie",
@@ -3601,11 +3601,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 171802,
-              "title": "Blade Runner 2099",
-              "release_date": "2026-11-24",
-              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
+              "tmdb_id": 310209,
+              "title": "Nine to Six",
+              "release_date": "2026-11-25",
+              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
             },
             {
               "media_type": "movie",
@@ -3617,11 +3617,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342696,
-              "title": "Plein",
-              "release_date": "2026-11-20",
-              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
-              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
+              "tmdb_id": 171802,
+              "title": "Blade Runner 2099",
+              "release_date": "2026-11-24",
+              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
             },
             {
               "media_type": "movie",
@@ -3633,11 +3633,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338549,
-              "title": "Mascarade",
+              "tmdb_id": 342696,
+              "title": "Plein",
               "release_date": "2026-11-20",
-              "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
-              "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
+              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
+              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
             },
             {
               "media_type": "movie",
@@ -3649,11 +3649,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 314131,
-              "title": "MELANIA the Series",
+              "tmdb_id": 338549,
+              "title": "Mascarade",
               "release_date": "2026-11-20",
-              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
-              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
+              "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
+              "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
             },
             {
               "media_type": "movie",
@@ -3665,11 +3665,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338547,
-              "title": "Friz i Wersow. W drodze",
-              "release_date": "2026-11-18",
-              "poster_path": "/a8kD3PbjgshEpcOjhXTkwahL9Dn.jpg",
-              "backdrop_path": "/8VBfz1ufyA0ausZI4nXfRBJJp5S.jpg"
+              "tmdb_id": 314131,
+              "title": "MELANIA the Series",
+              "release_date": "2026-11-20",
+              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
+              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
             }
           ]
         },
@@ -3698,7 +3698,7 @@
               "title": "The Man with the Bag",
               "release_date": "2026-12-02",
               "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-              "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg"
+              "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3718,11 +3718,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 337600,
-              "title": "The Boy Who Stole Billions",
-              "release_date": "2026-11-30",
-              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
-              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
+              "tmdb_id": 344635,
+              "title": "Rust to Gold: Secret Supercar Vaults",
+              "release_date": "2026-12-03",
+              "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+              "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
             },
             {
               "media_type": "movie",
@@ -3734,11 +3734,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341492,
-              "title": "Alan Carr's Great Big Bucket List",
-              "release_date": "2026-11-27",
-              "poster_path": "/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
-              "backdrop_path": "/9GxDqW5YV23UnUeB9MYz3rueVW.jpg"
+              "tmdb_id": 337600,
+              "title": "The Boy Who Stole Billions",
+              "release_date": "2026-11-30",
+              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
             },
             {
               "media_type": "movie",
@@ -3750,11 +3750,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 310209,
-              "title": "Nine to Six",
-              "release_date": "2026-11-25",
-              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+              "tmdb_id": 341492,
+              "title": "Alan Carr's Great Big Bucket List",
+              "release_date": "2026-11-27",
+              "poster_path": "/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
+              "backdrop_path": "/9GxDqW5YV23UnUeB9MYz3rueVW.jpg"
             },
             {
               "media_type": "movie",
@@ -3766,11 +3766,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 171802,
-              "title": "Blade Runner 2099",
-              "release_date": "2026-11-24",
-              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
+              "tmdb_id": 310209,
+              "title": "Nine to Six",
+              "release_date": "2026-11-25",
+              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
             },
             {
               "media_type": "movie",
@@ -3782,11 +3782,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342696,
-              "title": "Plein",
-              "release_date": "2026-11-20",
-              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
-              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
+              "tmdb_id": 171802,
+              "title": "Blade Runner 2099",
+              "release_date": "2026-11-24",
+              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
             },
             {
               "media_type": "movie",
@@ -3798,11 +3798,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338549,
-              "title": "Mascarade",
+              "tmdb_id": 342696,
+              "title": "Plein",
               "release_date": "2026-11-20",
-              "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
-              "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
+              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
+              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
             },
             {
               "media_type": "movie",
@@ -3814,11 +3814,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 314131,
-              "title": "MELANIA the Series",
+              "tmdb_id": 338549,
+              "title": "Mascarade",
               "release_date": "2026-11-20",
-              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
-              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
+              "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
+              "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
             },
             {
               "media_type": "movie",
@@ -3830,11 +3830,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338547,
-              "title": "Friz i Wersow. W drodze",
-              "release_date": "2026-11-18",
-              "poster_path": "/a8kD3PbjgshEpcOjhXTkwahL9Dn.jpg",
-              "backdrop_path": "/8VBfz1ufyA0ausZI4nXfRBJJp5S.jpg"
+              "tmdb_id": 314131,
+              "title": "MELANIA the Series",
+              "release_date": "2026-11-20",
+              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
+              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
             },
             {
               "media_type": "movie",
@@ -3846,11 +3846,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 332683,
-              "title": "Rock, Paper, Landmines",
-              "release_date": "2026-11-13",
-              "poster_path": "/kK5p5DJTS2rAzOVrvjhLMg7rsmm.jpg",
-              "backdrop_path": "/4Htao8kvzIdGVImpD614CCQgjDc.jpg"
+              "tmdb_id": 338547,
+              "title": "Friz i Wersow. W drodze",
+              "release_date": "2026-11-18",
+              "poster_path": "/a8kD3PbjgshEpcOjhXTkwahL9Dn.jpg",
+              "backdrop_path": "/8VBfz1ufyA0ausZI4nXfRBJJp5S.jpg"
             }
           ]
         },
@@ -3950,11 +3950,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344217,
-              "title": "One for All, All for Murder",
+              "tmdb_id": 344635,
+              "title": "Rust to Gold: Secret Supercar Vaults",
               "release_date": "2026-12-03",
-              "poster_path": "/n2elc9THJkZmerl7cvc6WGfeJ8g.jpg",
-              "backdrop_path": "/tS6S6sguIXoMMyC9QwQPYzXuu63.jpg"
+              "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+              "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
             },
             {
               "media_type": "movie",
@@ -3966,11 +3966,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 337600,
-              "title": "The Boy Who Stole Billions",
-              "release_date": "2026-11-30",
-              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
-              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
+              "tmdb_id": 344217,
+              "title": "One for All, All for Murder",
+              "release_date": "2026-12-03",
+              "poster_path": "/n2elc9THJkZmerl7cvc6WGfeJ8g.jpg",
+              "backdrop_path": "/tS6S6sguIXoMMyC9QwQPYzXuu63.jpg"
             },
             {
               "media_type": "movie",
@@ -3982,11 +3982,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341492,
-              "title": "Alan Carr's Great Big Bucket List",
-              "release_date": "2026-11-27",
-              "poster_path": "/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
-              "backdrop_path": "/9GxDqW5YV23UnUeB9MYz3rueVW.jpg"
+              "tmdb_id": 337600,
+              "title": "The Boy Who Stole Billions",
+              "release_date": "2026-11-30",
+              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
             },
             {
               "media_type": "movie",
@@ -3998,11 +3998,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 310209,
-              "title": "Nine to Six",
-              "release_date": "2026-11-25",
-              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+              "tmdb_id": 341492,
+              "title": "Alan Carr's Great Big Bucket List",
+              "release_date": "2026-11-27",
+              "poster_path": "/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
+              "backdrop_path": "/9GxDqW5YV23UnUeB9MYz3rueVW.jpg"
             },
             {
               "media_type": "movie",
@@ -4014,11 +4014,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 171802,
-              "title": "Blade Runner 2099",
-              "release_date": "2026-11-24",
-              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
+              "tmdb_id": 310209,
+              "title": "Nine to Six",
+              "release_date": "2026-11-25",
+              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
             },
             {
               "media_type": "movie",
@@ -4030,11 +4030,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342696,
-              "title": "Plein",
-              "release_date": "2026-11-20",
-              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
-              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
+              "tmdb_id": 171802,
+              "title": "Blade Runner 2099",
+              "release_date": "2026-11-24",
+              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
             },
             {
               "media_type": "movie",
@@ -4046,11 +4046,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 314131,
-              "title": "MELANIA the Series",
+              "tmdb_id": 342696,
+              "title": "Plein",
               "release_date": "2026-11-20",
-              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
-              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
+              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
+              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
             },
             {
               "media_type": "movie",
@@ -4062,11 +4062,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 332683,
-              "title": "Rock, Paper, Landmines",
-              "release_date": "2026-11-13",
-              "poster_path": "/kK5p5DJTS2rAzOVrvjhLMg7rsmm.jpg",
-              "backdrop_path": "/4Htao8kvzIdGVImpD614CCQgjDc.jpg"
+              "tmdb_id": 314131,
+              "title": "MELANIA the Series",
+              "release_date": "2026-11-20",
+              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
+              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
             }
           ]
         },
@@ -4210,8 +4210,8 @@
               "tmdb_id": 340419,
               "title": "Cars That Changed History",
               "release_date": "2026-10-29",
-              "poster_path": "",
-              "backdrop_path": ""
+              "poster_path": "/2hSV78mDwYPWOz7T1driWFZCXx5.jpg",
+              "backdrop_path": "/4C6ngOaRD1aQC4Ao7TZfWUwo4Iv.jpg"
             },
             {
               "media_type": "movie",
@@ -4419,11 +4419,11 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1715686,
-              "title": "Mickey's Home Alone",
-              "release_date": "2026-11-27",
-              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
+              "tmdb_id": 1847797,
+              "title": "\u05dc\u05e9\u05d1\u05d5\u05e8 \u05d0\u05ea \u05e1\u05e4\u05e0\u05e1\u05e8 \u05de\u05ea\u05d9\u05d5\u05e1",
+              "release_date": "2026-12-04",
+              "poster_path": "/uG5H9JWyz6TUphpEEjScixG6Z4v.jpg",
+              "backdrop_path": "/7iPrMH9AuWQx6BW0XZXTIZebKDv.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4435,11 +4435,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1447853,
-              "title": "Oasis: Don't Look Back in Anger",
-              "release_date": "2026-09-09",
-              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
+              "tmdb_id": 1715686,
+              "title": "Mickey's Home Alone",
+              "release_date": "2026-11-27",
+              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4451,11 +4451,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1384216,
-              "title": "The Dog Stars",
-              "release_date": "2026-08-26",
-              "poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
-              "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg"
+              "tmdb_id": 1447853,
+              "title": "Oasis: Don't Look Back in Anger",
+              "release_date": "2026-09-09",
+              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4467,11 +4467,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1493400,
-              "title": "Camp Rock 3",
-              "release_date": "2026-08-14",
-              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
-              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
+              "tmdb_id": 1384216,
+              "title": "The Dog Stars",
+              "release_date": "2026-08-26",
+              "poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+              "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4483,11 +4483,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 675871,
-              "title": "Super Troopers 3",
-              "release_date": "2026-08-07",
-              "poster_path": "/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-              "backdrop_path": "/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg"
+              "tmdb_id": 1493400,
+              "title": "Camp Rock 3",
+              "release_date": "2026-08-14",
+              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
+              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4499,11 +4499,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1307118,
-              "title": "Soulm8te",
-              "release_date": "2026-08-01",
-              "poster_path": "/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
-              "backdrop_path": "/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg"
+              "tmdb_id": 675871,
+              "title": "Super Troopers 3",
+              "release_date": "2026-08-07",
+              "poster_path": "/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+              "backdrop_path": "/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4515,11 +4515,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1318621,
-              "title": "Descendants: Wicked Wonderland",
-              "release_date": "2026-07-17",
-              "poster_path": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
-              "backdrop_path": "/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
+              "tmdb_id": 1307118,
+              "title": "Soulm8te",
+              "release_date": "2026-08-01",
+              "poster_path": "/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+              "backdrop_path": "/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4531,11 +4531,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1108427,
-              "title": "Moana",
-              "release_date": "2026-07-10",
-              "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
-              "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg"
+              "tmdb_id": 1318621,
+              "title": "Descendants: Wicked Wonderland",
+              "release_date": "2026-07-17",
+              "poster_path": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
+              "backdrop_path": "/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4547,11 +4547,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1725116,
-              "title": "Simpsley",
-              "release_date": "2026-07-03",
-              "poster_path": "/qkJefER6Ym4v2KC1v4qK34AlcVo.jpg",
-              "backdrop_path": "/xA2uHYgb5RCVPdFe1acQqOB3EhD.jpg"
+              "tmdb_id": 1108427,
+              "title": "Moana",
+              "release_date": "2026-07-10",
+              "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+              "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4563,11 +4563,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1716513,
-              "title": "Extreme Makeover: Homer Edition",
-              "release_date": "2026-06-17",
-              "poster_path": "/vim76mMXig00YRxN2iGYJASoGkP.jpg",
-              "backdrop_path": "/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg"
+              "tmdb_id": 1725116,
+              "title": "Simpsley",
+              "release_date": "2026-07-03",
+              "poster_path": "/qkJefER6Ym4v2KC1v4qK34AlcVo.jpg",
+              "backdrop_path": "/xA2uHYgb5RCVPdFe1acQqOB3EhD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5083,11 +5083,11 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1715686,
-              "title": "Mickey's Home Alone",
-              "release_date": "2026-11-26",
-              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
+              "tmdb_id": 1519780,
+              "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+              "release_date": "2026-12-04",
+              "poster_path": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+              "backdrop_path": "/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5099,11 +5099,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1596314,
-              "title": "Give Me the Ball!",
-              "release_date": "2026-11-23",
-              "poster_path": "/3c676NigenwRlT1VmW3do9IU5Hd.jpg",
-              "backdrop_path": "/3E7yiIPQDEETOBVYDzVDgbnUM0.jpg"
+              "tmdb_id": 1715686,
+              "title": "Mickey's Home Alone",
+              "release_date": "2026-11-26",
+              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5115,11 +5115,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1826442,
-              "title": "Expedition: Saving Our Seas",
-              "release_date": "2026-11-14",
-              "poster_path": "/gvDT4GGE04bknYuT4dcni9TrLi4.jpg",
-              "backdrop_path": "/hObUQ27znUjR5muP8rXR19lCuyF.jpg"
+              "tmdb_id": 1596314,
+              "title": "Give Me the Ball!",
+              "release_date": "2026-11-23",
+              "poster_path": "/3c676NigenwRlT1VmW3do9IU5Hd.jpg",
+              "backdrop_path": "/3E7yiIPQDEETOBVYDzVDgbnUM0.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5131,11 +5131,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1716604,
-              "title": "A Proud Family Wizmas",
+              "tmdb_id": 1826442,
+              "title": "Expedition: Saving Our Seas",
               "release_date": "2026-11-14",
-              "poster_path": "/11wLgcyi1712tk891oqT1SblmAY.jpg",
-              "backdrop_path": "/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg"
+              "poster_path": "/gvDT4GGE04bknYuT4dcni9TrLi4.jpg",
+              "backdrop_path": "/hObUQ27znUjR5muP8rXR19lCuyF.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5147,11 +5147,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1750432,
-              "title": "Spidey and the Avengers: Halloween Team-Up!",
-              "release_date": "2026-09-25",
-              "poster_path": "/hPucpn2pmszkcqRVHmrlUYK0PtG.jpg",
-              "backdrop_path": "/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg"
+              "tmdb_id": 1716604,
+              "title": "A Proud Family Wizmas",
+              "release_date": "2026-11-14",
+              "poster_path": "/11wLgcyi1712tk891oqT1SblmAY.jpg",
+              "backdrop_path": "/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5163,11 +5163,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1770842,
-              "title": "Max vs 100",
-              "release_date": "2026-09-16",
-              "poster_path": "/mHbOZIrkSkoxpKLGfk1577GjRPb.jpg",
-              "backdrop_path": "/7PLe3tUKYxm8HlnME3LQbF8Wab4.jpg"
+              "tmdb_id": 1750432,
+              "title": "Spidey and the Avengers: Halloween Team-Up!",
+              "release_date": "2026-09-25",
+              "poster_path": "/hPucpn2pmszkcqRVHmrlUYK0PtG.jpg",
+              "backdrop_path": "/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5179,11 +5179,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1447853,
-              "title": "Oasis: Don't Look Back in Anger",
-              "release_date": "2026-09-10",
-              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
+              "tmdb_id": 1770842,
+              "title": "Max vs 100",
+              "release_date": "2026-09-16",
+              "poster_path": "/mHbOZIrkSkoxpKLGfk1577GjRPb.jpg",
+              "backdrop_path": "/7PLe3tUKYxm8HlnME3LQbF8Wab4.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5195,11 +5195,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1731694,
-              "title": "LEGO Star Wars: The Mandalorian",
-              "release_date": "2026-09-02",
-              "poster_path": "/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
-              "backdrop_path": "/upecGaCuQOIbSpdz85mrJ395UMg.jpg"
+              "tmdb_id": 1447853,
+              "title": "Oasis: Don't Look Back in Anger",
+              "release_date": "2026-09-10",
+              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5211,11 +5211,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1729723,
-              "title": "Yellow Mirror",
-              "release_date": "2026-08-26",
-              "poster_path": "/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
-              "backdrop_path": "/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg"
+              "tmdb_id": 1731694,
+              "title": "LEGO Star Wars: The Mandalorian",
+              "release_date": "2026-09-02",
+              "poster_path": "/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
+              "backdrop_path": "/upecGaCuQOIbSpdz85mrJ395UMg.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5227,11 +5227,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1384216,
-              "title": "The Dog Stars",
-              "release_date": "2026-08-27",
-              "poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
-              "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg"
+              "tmdb_id": 1729723,
+              "title": "Yellow Mirror",
+              "release_date": "2026-08-26",
+              "poster_path": "/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
+              "backdrop_path": "/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5581,11 +5581,11 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1817736,
-              "title": "Dasher",
-              "release_date": "2026-11-28",
-              "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-              "backdrop_path": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg"
+              "tmdb_id": 1519780,
+              "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+              "release_date": "2026-12-04",
+              "poster_path": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+              "backdrop_path": "/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5597,11 +5597,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1715686,
-              "title": "Mickey's Home Alone",
-              "release_date": "2026-11-27",
-              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
+              "tmdb_id": 1817736,
+              "title": "Dasher",
+              "release_date": "2026-11-28",
+              "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+              "backdrop_path": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5613,11 +5613,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1825023,
-              "title": "Che bella giornata!",
-              "release_date": "2026-11-15",
-              "poster_path": "",
-              "backdrop_path": ""
+              "tmdb_id": 1715686,
+              "title": "Mickey's Home Alone",
+              "release_date": "2026-11-27",
+              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5629,11 +5629,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1447853,
-              "title": "Oasis: Don't Look Back in Anger",
-              "release_date": "2026-09-10",
-              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
+              "tmdb_id": 1825023,
+              "title": "Che bella giornata!",
+              "release_date": "2026-11-15",
+              "poster_path": "",
+              "backdrop_path": ""
             },
             {
               "media_type": "tvshow",
@@ -5645,11 +5645,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1384216,
-              "title": "The Dog Stars",
-              "release_date": "2026-08-26",
-              "poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
-              "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg"
+              "tmdb_id": 1447853,
+              "title": "Oasis: Don't Look Back in Anger",
+              "release_date": "2026-09-10",
+              "poster_path": "/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+              "backdrop_path": "/7Ud7QIJo21odjCaev6V4md9sK16.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5661,11 +5661,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1732625,
-              "title": "LEGO Disney Princess: Magical Mayhem",
-              "release_date": "2026-08-21",
-              "poster_path": "/3tCKtHBq9LC5Vd8S1UHVocZDj0l.jpg",
-              "backdrop_path": "/kBrBcgdite6vpa6VkYEcjZuof7z.jpg"
+              "tmdb_id": 1384216,
+              "title": "The Dog Stars",
+              "release_date": "2026-08-26",
+              "poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+              "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5677,11 +5677,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1493400,
-              "title": "Camp Rock 3",
-              "release_date": "2026-08-14",
-              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
-              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
+              "tmdb_id": 1732625,
+              "title": "LEGO Disney Princess: Magical Mayhem",
+              "release_date": "2026-08-21",
+              "poster_path": "/3tCKtHBq9LC5Vd8S1UHVocZDj0l.jpg",
+              "backdrop_path": "/kBrBcgdite6vpa6VkYEcjZuof7z.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5693,11 +5693,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1728954,
-              "title": "My Grandfather Charles Manson",
-              "release_date": "2026-07-22",
-              "poster_path": "/mIIcUNjuMvF3TLqb5JPSPKwYPcA.jpg",
-              "backdrop_path": "/vFLe1fespB5YMi9ZYg1XHxerWpW.jpg"
+              "tmdb_id": 1493400,
+              "title": "Camp Rock 3",
+              "release_date": "2026-08-14",
+              "poster_path": "/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
+              "backdrop_path": "/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5709,11 +5709,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1318621,
-              "title": "Descendants: Wicked Wonderland",
-              "release_date": "2026-07-17",
-              "poster_path": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
-              "backdrop_path": "/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
+              "tmdb_id": 1728954,
+              "title": "My Grandfather Charles Manson",
+              "release_date": "2026-07-22",
+              "poster_path": "/mIIcUNjuMvF3TLqb5JPSPKwYPcA.jpg",
+              "backdrop_path": "/vFLe1fespB5YMi9ZYg1XHxerWpW.jpg"
             },
             {
               "media_type": "tvshow",
@@ -5725,11 +5725,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1108427,
-              "title": "Moana",
-              "release_date": "2026-08-19",
-              "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
-              "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg"
+              "tmdb_id": 1318621,
+              "title": "Descendants: Wicked Wonderland",
+              "release_date": "2026-07-17",
+              "poster_path": "/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg",
+              "backdrop_path": "/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
             },
             {
               "media_type": "tvshow",
@@ -8941,7 +8941,7 @@
               "title": "My Favorite Murder",
               "release_date": "2026-12-03",
               "poster_path": "/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
-              "backdrop_path": "/lMI54pwxRVpI75jnWs1wp8BAxHa.jpg"
+              "backdrop_path": "/2Alt0VpP5H1yIVfeUemrQQmI1T6.jpg"
             },
             {
               "media_type": "movie",
@@ -9005,7 +9005,7 @@
               "title": "OOBAH: Scams for a Better Tomorrow",
               "release_date": "2026-11-22",
               "poster_path": "/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
-              "backdrop_path": "/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg"
+              "backdrop_path": "/z2e43le4BfA1l2g16nN9M9DEGyl.jpg"
             },
             {
               "media_type": "movie",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T00:54:13Z",
+  "generated_at": "2026-12-11T03:27:59Z",
   "source": {
     "top10": "flixpatrol",
     "recently_added": "tmdb_discover"
@@ -16,6 +16,22 @@
           "recently_added": [
             {
               "media_type": "movie",
+              "tmdb_id": 1866031,
+              "title": "Sing: Holiday Dance-Off",
+              "release_date": "2026-12-09",
+              "poster_path": "/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+              "backdrop_path": "/5tjugOHNlHX3JHew207GG044nsJ.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
+            },
+            {
+              "media_type": "movie",
               "tmdb_id": 1860352,
               "title": "Jagun Jagun 2 (War of Warriors)",
               "release_date": "2026-12-04",
@@ -24,11 +40,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -40,11 +56,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -56,11 +72,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -72,11 +88,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -88,11 +104,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -104,11 +120,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -120,11 +136,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -136,11 +152,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
               "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -152,27 +168,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1811599,
-              "title": "Tyson Fury",
-              "release_date": "2026-11-27",
-              "poster_path": "/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
-              "backdrop_path": "/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -190,11 +190,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -206,11 +206,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -222,11 +222,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -238,11 +238,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -254,11 +254,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -270,11 +270,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -286,11 +286,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -302,11 +302,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -318,11 +318,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -334,11 +334,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -352,15 +352,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -372,11 +372,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -388,11 +388,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -404,11 +404,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -420,11 +420,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -436,11 +436,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -452,11 +452,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -468,11 +468,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -484,11 +484,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -500,11 +500,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -518,15 +518,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 345207,
+              "title": "4U.dou",
+              "release_date": "2026-12-09",
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -538,11 +538,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -554,11 +554,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -570,11 +570,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -586,11 +586,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
-              "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -602,11 +602,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
+              "release_date": "2026-12-04",
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -618,11 +618,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -634,11 +634,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -650,11 +650,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -666,11 +666,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             }
           ]
         },
@@ -688,11 +688,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 345207,
+              "title": "4U.dou",
+              "release_date": "2026-12-09",
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -704,11 +704,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -720,11 +720,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -736,11 +736,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -752,11 +752,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
-              "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -768,11 +768,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
+              "release_date": "2026-12-04",
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -784,11 +784,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -800,11 +800,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -816,11 +816,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -832,11 +832,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             }
           ]
         },
@@ -850,15 +850,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -870,11 +870,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -886,11 +886,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -902,11 +902,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -918,11 +918,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -934,11 +934,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -950,11 +950,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -966,11 +966,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -982,11 +982,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -998,11 +998,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -1012,19 +1012,35 @@
           "recently_added": [
             {
               "media_type": "movie",
+              "tmdb_id": 1866031,
+              "title": "Sing: Holiday Dance-Off",
+              "release_date": "2026-12-09",
+              "poster_path": "/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+              "backdrop_path": "/5tjugOHNlHX3JHew207GG044nsJ.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
+            },
+            {
+              "media_type": "movie",
               "tmdb_id": 1379537,
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1036,11 +1052,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1052,11 +1068,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -1068,11 +1084,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -1084,11 +1100,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -1100,11 +1116,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -1116,11 +1132,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -1132,11 +1148,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
               "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -1148,27 +1164,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1791730,
-              "title": "Primetime Preacher$",
-              "release_date": "2026-11-20",
-              "poster_path": "/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-              "backdrop_path": "/kWuGqljCzwqRm36qDXU85Yh6VhM.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -1186,11 +1186,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -1202,11 +1202,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1218,11 +1218,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1234,11 +1234,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -1250,11 +1250,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -1266,11 +1266,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -1282,11 +1282,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -1298,11 +1298,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -1314,11 +1314,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -1330,11 +1330,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -1352,11 +1352,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -1368,11 +1368,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1384,11 +1384,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1400,11 +1400,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -1416,11 +1416,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -1432,11 +1432,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -1448,11 +1448,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -1464,11 +1464,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -1480,11 +1480,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -1496,11 +1496,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -1514,15 +1514,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -1534,11 +1534,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1550,11 +1550,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1566,11 +1566,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -1582,11 +1582,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -1598,11 +1598,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -1614,11 +1614,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -1630,11 +1630,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -1646,11 +1646,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -1662,11 +1662,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -1684,11 +1684,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -1700,11 +1700,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1716,11 +1716,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1732,11 +1732,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -1748,11 +1748,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -1764,11 +1764,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -1780,11 +1780,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -1796,11 +1796,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -1812,11 +1812,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -1828,11 +1828,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -1850,11 +1850,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -1866,11 +1866,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1882,11 +1882,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1898,11 +1898,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -1914,11 +1914,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -1930,11 +1930,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -1946,11 +1946,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -1962,11 +1962,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -1978,11 +1978,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -1994,11 +1994,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -2016,11 +2016,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -2032,11 +2032,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2048,11 +2048,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2064,11 +2064,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -2080,11 +2080,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -2096,11 +2096,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -2112,11 +2112,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -2128,11 +2128,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -2144,11 +2144,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -2160,11 +2160,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -2182,11 +2182,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -2198,11 +2198,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2214,11 +2214,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2230,11 +2230,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -2246,11 +2246,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -2262,11 +2262,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -2278,11 +2278,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -2294,11 +2294,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -2310,11 +2310,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -2326,11 +2326,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -2348,11 +2348,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -2364,11 +2364,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2380,11 +2380,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2396,11 +2396,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -2412,11 +2412,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -2428,11 +2428,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -2444,11 +2444,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -2460,11 +2460,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -2476,11 +2476,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -2488,15 +2488,15 @@
               "title": "Spider-Man: Brand New Day",
               "release_date": "2026-07-29",
               "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-              "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+              "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -2510,15 +2510,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -2530,11 +2530,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2546,11 +2546,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2562,11 +2562,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -2578,11 +2578,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -2594,11 +2594,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -2610,11 +2610,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -2626,11 +2626,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -2642,11 +2642,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -2658,11 +2658,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -2680,11 +2680,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -2696,11 +2696,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2712,11 +2712,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2728,11 +2728,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -2744,11 +2744,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
               "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -2760,11 +2760,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -2776,11 +2776,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -2792,11 +2792,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -2808,11 +2808,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -2824,11 +2824,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 334379,
+              "title": "Empress of Flames",
+              "release_date": "2026-12-03",
+              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
             }
           ]
         },
@@ -2842,15 +2842,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 345207,
+              "title": "4U.dou",
+              "release_date": "2026-12-09",
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -2862,11 +2862,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -2878,11 +2878,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2894,11 +2894,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2910,11 +2910,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
-              "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -2926,11 +2926,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
+              "release_date": "2026-12-04",
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -2942,11 +2942,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 335339,
-              "title": "Our Blues",
-              "release_date": "2026-12-03",
-              "poster_path": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-              "backdrop_path": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -2958,11 +2958,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -2974,11 +2974,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -2990,11 +2990,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             }
           ]
         },
@@ -3008,15 +3008,15 @@
               "title": "The Gallerist",
               "release_date": "2026-12-04",
               "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-              "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
+              "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 345207,
+              "title": "4U.dou",
+              "release_date": "2026-12-09",
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -3028,11 +3028,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
             },
             {
               "media_type": "movie",
@@ -3044,11 +3044,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -3060,11 +3060,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -3076,11 +3076,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 233732,
-              "title": "All the Love Our Hearts Carry",
-              "release_date": "2026-12-04",
-              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
-              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -3092,11 +3092,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
+              "release_date": "2026-12-04",
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -3108,11 +3108,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 335339,
-              "title": "Our Blues",
-              "release_date": "2026-12-03",
-              "poster_path": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-              "backdrop_path": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -3124,11 +3124,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -3140,11 +3140,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
-              "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "tmdb_id": 233732,
+              "title": "All the Love Our Hearts Carry",
+              "release_date": "2026-12-04",
+              "poster_path": "/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+              "backdrop_path": "/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg"
             },
             {
               "media_type": "movie",
@@ -3156,11 +3156,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344491,
-              "title": "\uc601\uc7ac\ubc1c\uad74\ub2e8 \ub354 \uc0ac\uc774\uc5b8\ud2f0\uc2a4\ud2b8",
-              "release_date": "2026-12-02",
-              "poster_path": "/1ysq0PBYUfx6m5kFStmLx9gXkNq.jpg",
-              "backdrop_path": "/7dOkEAaZBZin0BFlObe0iBoUI0w.jpg"
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
+              "release_date": "2026-12-03",
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             }
           ]
         },
@@ -3178,11 +3178,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 345207,
+              "title": "4U.dou",
+              "release_date": "2026-12-09",
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -3194,11 +3194,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+              "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1733518,
+              "title": "Bouma",
+              "release_date": "2026-11-12",
+              "poster_path": "/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+              "backdrop_path": "/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -3210,11 +3226,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -3226,11 +3242,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 281722,
-              "title": "O Saathi Re",
-              "release_date": "2026-12-04",
-              "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             },
             {
               "media_type": "movie",
@@ -3242,11 +3258,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342322,
-              "title": "Literally! With Rob Lowe",
-              "release_date": "2026-12-03",
-              "poster_path": "",
-              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
+              "tmdb_id": 340516,
+              "title": "The December Breeze",
+              "release_date": "2026-12-04",
+              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             },
             {
               "media_type": "movie",
@@ -3258,11 +3274,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 335339,
-              "title": "Our Blues",
-              "release_date": "2026-12-03",
-              "poster_path": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-              "backdrop_path": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg"
+              "tmdb_id": 334629,
+              "title": "Love Is Blind: South Africa",
+              "release_date": "2026-12-04",
+              "poster_path": "/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
             },
             {
               "media_type": "movie",
@@ -3274,11 +3290,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334379,
-              "title": "Empress of Flames",
-              "release_date": "2026-12-03",
-              "poster_path": "/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-              "backdrop_path": "/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg"
+              "tmdb_id": 281722,
+              "title": "O Saathi Re",
+              "release_date": "2026-12-04",
+              "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+              "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg"
             },
             {
               "media_type": "movie",
@@ -3290,11 +3306,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288672,
-              "title": "Pride and Prejudice",
+              "tmdb_id": 342322,
+              "title": "Literally! With Rob Lowe",
               "release_date": "2026-12-03",
-              "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-              "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
+              "poster_path": "",
+              "backdrop_path": "/8EryjlZBRrt5dmsLDYjl8CzSSVj.jpg"
             },
             {
               "media_type": "movie",
@@ -3306,27 +3322,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343798,
-              "title": "World War II: Behind Enemy Lines",
-              "release_date": "2026-12-02",
-              "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-              "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1453407,
-              "title": "Gajab Raat",
-              "release_date": "2026-10-23",
-              "poster_path": "/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
-              "backdrop_path": "/8I4YFWgi9IZW4VUi398A0BqLnm.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 341091,
-              "title": "The Good Boss",
-              "release_date": "2026-12-02",
-              "poster_path": "/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
-              "backdrop_path": "/qlyA5Iz8CZSukXrvROCytX3sbL6.jpg"
+              "tmdb_id": 335339,
+              "title": "Our Blues",
+              "release_date": "2026-12-03",
+              "poster_path": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
+              "backdrop_path": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg"
             }
           ]
         }
@@ -3554,7 +3554,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 344635,
-              "title": "Rust to Gold: Secret Supercar Vaults",
+              "title": "Hurdadan Alt\u0131na: Gizli Garajlar",
               "release_date": "2026-12-03",
               "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
               "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
@@ -3612,7 +3612,7 @@
               "tmdb_id": 1733518,
               "title": "Bouma",
               "release_date": "2026-11-13",
-              "poster_path": "/3l6fJpEvtWPfLNlpNPdvXi7WAMK.jpg",
+              "poster_path": "/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
               "backdrop_path": "/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg"
             },
             {
@@ -3719,7 +3719,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 344635,
-              "title": "Rust to Gold: Secret Supercar Vaults",
+              "title": "Hurdadan Alt\u0131na: Gizli Garajlar",
               "release_date": "2026-12-03",
               "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
               "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
@@ -3951,7 +3951,7 @@
             {
               "media_type": "tvshow",
               "tmdb_id": 344635,
-              "title": "Rust to Gold: Secret Supercar Vaults",
+              "title": "Hurdadan Alt\u0131na: Gizli Garajlar",
               "release_date": "2026-12-03",
               "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
               "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
@@ -7356,11 +7356,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320507,
-              "title": "The Secret Lives of Mormon Wives: Orange County",
-              "release_date": "2026-11-12",
-              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-              "backdrop_path": "/ztlemjhfgbj6wtYosghkUjBOj8o.jpg"
+              "tmdb_id": 334412,
+              "title": "Student of the Year: After Dark",
+              "release_date": "2026-11-13",
+              "poster_path": "/qhIGdVcH2eSIRckuPTrjryJJxvv.jpg",
+              "backdrop_path": "/kaugQAtftkyTmZe9DxZOu01AIA3.jpg"
             },
             {
               "media_type": "movie",
@@ -7372,11 +7372,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340321,
-              "title": "Style Wars",
-              "release_date": "2026-11-11",
-              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
-              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
+              "tmdb_id": 341828,
+              "title": "Pushpaka Vimanam",
+              "release_date": "2026-11-12",
+              "poster_path": "/t2Ai3wpnCHzcM39DtRHRceH6VoM.jpg",
+              "backdrop_path": "/8ENGGYTSdF5t42BHzOrl57mlCnF.jpg"
             },
             {
               "media_type": "movie",
@@ -7388,11 +7388,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340053,
-              "title": "Get Huge: Looksmaxxing to Death",
-              "release_date": "2026-11-10",
-              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
-              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
+              "tmdb_id": 320507,
+              "title": "The Secret Lives of Mormon Wives: Orange County",
+              "release_date": "2026-11-12",
+              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+              "backdrop_path": "/ztlemjhfgbj6wtYosghkUjBOj8o.jpg"
             },
             {
               "media_type": "movie",
@@ -7404,11 +7404,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341813,
-              "title": "The Well",
-              "release_date": "2026-11-09",
-              "poster_path": "/kJxlDirpnTUnmVpqGAgl0dxM4VQ.jpg",
-              "backdrop_path": "/nRTLOJJy07Wc28OYE7VXl89gYBt.jpg"
+              "tmdb_id": 340321,
+              "title": "Style Wars",
+              "release_date": "2026-11-11",
+              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
+              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
             }
           ]
         }
@@ -8695,11 +8695,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 332118,
-              "title": "Team Moms: Baseball",
-              "release_date": "2026-09-24",
-              "poster_path": "/4uVnnhJ6z0bNN6c1UzcCp1zGIe7.jpg",
-              "backdrop_path": "/xXAYs3cDMFHUOgB7eVT5LhwV3Z1.jpg"
+              "tmdb_id": 319800,
+              "title": "NCIS: New York",
+              "release_date": "2026-10-06",
+              "poster_path": "/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+              "backdrop_path": "/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg"
             },
             {
               "media_type": "movie",
@@ -8711,11 +8711,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 332657,
-              "title": "Route 187",
-              "release_date": "2026-09-16",
-              "poster_path": "/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
-              "backdrop_path": "/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
+              "tmdb_id": 332118,
+              "title": "Team Moms: Baseball",
+              "release_date": "2026-09-24",
+              "poster_path": "/4uVnnhJ6z0bNN6c1UzcCp1zGIe7.jpg",
+              "backdrop_path": "/xXAYs3cDMFHUOgB7eVT5LhwV3Z1.jpg"
             },
             {
               "media_type": "movie",
@@ -8727,11 +8727,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 252105,
-              "title": "Golden Axe",
+              "tmdb_id": 332657,
+              "title": "Route 187",
               "release_date": "2026-09-16",
-              "poster_path": "/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
-              "backdrop_path": "/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg"
+              "poster_path": "/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
+              "backdrop_path": "/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
             },
             {
               "media_type": "movie",
@@ -8743,11 +8743,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330912,
-              "title": "The Varnell Hill Show",
-              "release_date": "2026-09-01",
-              "poster_path": "/nZbQHs1WCf2H8NJ8hzR0n5LoeT6.jpg",
-              "backdrop_path": "/tE5EU20M9fHufcLXw2I8lM1hTMu.jpg"
+              "tmdb_id": 252105,
+              "title": "Golden Axe",
+              "release_date": "2026-09-16",
+              "poster_path": "/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
+              "backdrop_path": "/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg"
             }
           ]
         },
@@ -8861,11 +8861,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 332118,
-              "title": "Team Moms: Baseball",
-              "release_date": "2026-09-24",
-              "poster_path": "/4uVnnhJ6z0bNN6c1UzcCp1zGIe7.jpg",
-              "backdrop_path": "/xXAYs3cDMFHUOgB7eVT5LhwV3Z1.jpg"
+              "tmdb_id": 319800,
+              "title": "NCIS: New York",
+              "release_date": "2026-10-06",
+              "poster_path": "/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+              "backdrop_path": "/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg"
             },
             {
               "media_type": "movie",
@@ -8877,11 +8877,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 332657,
-              "title": "Route 187",
-              "release_date": "2026-09-16",
-              "poster_path": "/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
-              "backdrop_path": "/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
+              "tmdb_id": 332118,
+              "title": "Team Moms: Baseball",
+              "release_date": "2026-09-24",
+              "poster_path": "/4uVnnhJ6z0bNN6c1UzcCp1zGIe7.jpg",
+              "backdrop_path": "/xXAYs3cDMFHUOgB7eVT5LhwV3Z1.jpg"
             },
             {
               "media_type": "movie",
@@ -8893,11 +8893,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 252105,
-              "title": "Golden Axe",
+              "tmdb_id": 332657,
+              "title": "Route 187",
               "release_date": "2026-09-16",
-              "poster_path": "/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
-              "backdrop_path": "/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg"
+              "poster_path": "/yfP9A3IaKE00U1ap1y7wAoZRzeC.jpg",
+              "backdrop_path": "/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
             },
             {
               "media_type": "movie",
@@ -8909,11 +8909,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330912,
-              "title": "The Varnell Hill Show",
-              "release_date": "2026-09-01",
-              "poster_path": "/nZbQHs1WCf2H8NJ8hzR0n5LoeT6.jpg",
-              "backdrop_path": "/tE5EU20M9fHufcLXw2I8lM1hTMu.jpg"
+              "tmdb_id": 252105,
+              "title": "Golden Axe",
+              "release_date": "2026-09-16",
+              "poster_path": "/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
+              "backdrop_path": "/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg"
             }
           ]
         }
@@ -8929,22 +8929,6 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1547917,
-              "title": "Melt My Heart This Christmas",
-              "release_date": "2025-12-10",
-              "poster_path": "/10RrWFTCWL01PG2cDOQBEY0GojR.jpg",
-              "backdrop_path": "/3JfxTr2JW8UOaTHXsyUGKItpt92.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 344557,
-              "title": "Fanny - la s\u00e9rie",
-              "release_date": "2026-12-03",
-              "poster_path": "/nz0eZFmXFR6K8koFVfZ4D2XnO3Q.jpg",
-              "backdrop_path": ""
-            },
-            {
-              "media_type": "movie",
               "tmdb_id": 1856294,
               "title": "Le C\u0153ur a ses raisons - \u00c9pisode sp\u00e9cial",
               "release_date": "2026-12-07",
@@ -8953,11 +8937,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342644,
-              "title": "My Favorite Murder",
-              "release_date": "2026-12-03",
-              "poster_path": "/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
-              "backdrop_path": "/2Alt0VpP5H1yIVfeUemrQQmI1T6.jpg"
+              "tmdb_id": 332315,
+              "title": "Une saison br\u00fblante",
+              "release_date": "2026-12-09",
+              "poster_path": "/5ZSNOXOPCa6pol8KUmZGaRqEdus.jpg",
+              "backdrop_path": "/gMths4kEeDYMMU2BLejHLoEHa1h.jpg"
             },
             {
               "media_type": "movie",
@@ -8969,11 +8953,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344419,
-              "title": "Th\u00e9rapute",
-              "release_date": "2026-12-02",
-              "poster_path": "/69uxSXs99cRNqOFZUfp0ipspOOD.jpg",
-              "backdrop_path": "/pI8Q02m6h7StOuIxbNVDlUtzYWF.jpg"
+              "tmdb_id": 344557,
+              "title": "Fanny - la s\u00e9rie",
+              "release_date": "2026-12-03",
+              "poster_path": "/nz0eZFmXFR6K8koFVfZ4D2XnO3Q.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -8985,11 +8969,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344334,
-              "title": "The Advent Calendar",
-              "release_date": "2026-12-01",
-              "poster_path": "/gLFACnuYMCe0dhveo0phmwlsKyI.jpg",
-              "backdrop_path": "/pJ0bcgtZ28Jr9BUjewR3VjG9meL.jpg"
+              "tmdb_id": 342644,
+              "title": "My Favorite Murder",
+              "release_date": "2026-12-03",
+              "poster_path": "/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
+              "backdrop_path": "/2Alt0VpP5H1yIVfeUemrQQmI1T6.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1841488,
+              "title": "Heal with The Princess of Wales",
+              "release_date": "2026-12-07",
+              "poster_path": "/mE9pd1tHBh9oLDGdqa211US8NA0.jpg",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 344419,
+              "title": "Th\u00e9rapute",
+              "release_date": "2026-12-02",
+              "poster_path": "/69uxSXs99cRNqOFZUfp0ipspOOD.jpg",
+              "backdrop_path": "/pI8Q02m6h7StOuIxbNVDlUtzYWF.jpg"
             },
             {
               "media_type": "movie",
@@ -9001,11 +9001,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 311927,
-              "title": "Bonne nuit Chuck",
+              "tmdb_id": 344334,
+              "title": "The Advent Calendar",
               "release_date": "2026-12-01",
-              "poster_path": "/vZMMEFP4bfmzwiqGGAOn8qPWcs.jpg",
-              "backdrop_path": "/rIjYif59uAiSr36BjqodcUsYOhR.jpg"
+              "poster_path": "/gLFACnuYMCe0dhveo0phmwlsKyI.jpg",
+              "backdrop_path": "/pJ0bcgtZ28Jr9BUjewR3VjG9meL.jpg"
             },
             {
               "media_type": "movie",
@@ -9017,11 +9017,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341164,
-              "title": "OOBAH: Scams for a Better Tomorrow",
-              "release_date": "2026-11-22",
-              "poster_path": "/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
-              "backdrop_path": "/z2e43le4BfA1l2g16nN9M9DEGyl.jpg"
+              "tmdb_id": 311927,
+              "title": "Bonne nuit Chuck",
+              "release_date": "2026-12-01",
+              "poster_path": "/vZMMEFP4bfmzwiqGGAOn8qPWcs.jpg",
+              "backdrop_path": "/rIjYif59uAiSr36BjqodcUsYOhR.jpg"
             },
             {
               "media_type": "movie",
@@ -9033,11 +9033,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 249565,
-              "title": "The Good Daughter",
-              "release_date": "2026-11-12",
-              "poster_path": "/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-              "backdrop_path": "/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg"
+              "tmdb_id": 341164,
+              "title": "OOBAH: Scams for a Better Tomorrow",
+              "release_date": "2026-11-22",
+              "poster_path": "/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
+              "backdrop_path": "/z2e43le4BfA1l2g16nN9M9DEGyl.jpg"
             },
             {
               "media_type": "movie",
@@ -9049,11 +9049,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338401,
-              "title": "Je te tiens",
-              "release_date": "2026-11-11",
-              "poster_path": "/eErYVuZT9BGzTCrFb3CrZQdAaMV.jpg",
-              "backdrop_path": "/tM84hlrXrKCsFOl5eC6amMAvngA.jpg"
+              "tmdb_id": 249565,
+              "title": "The Good Daughter",
+              "release_date": "2026-11-12",
+              "poster_path": "/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+              "backdrop_path": "/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg"
             },
             {
               "media_type": "movie",
@@ -9065,11 +9065,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302118,
-              "title": "I Kill the Bear",
-              "release_date": "2026-11-06",
-              "poster_path": "/5EJycujPz6S8kkGowVzNfde2CQU.jpg",
-              "backdrop_path": "/hpkCZZIuWbmx9fD6bkesbGdeVuk.jpg"
+              "tmdb_id": 338401,
+              "title": "Je te tiens",
+              "release_date": "2026-11-11",
+              "poster_path": "/eErYVuZT9BGzTCrFb3CrZQdAaMV.jpg",
+              "backdrop_path": "/tM84hlrXrKCsFOl5eC6amMAvngA.jpg"
             },
             {
               "media_type": "movie",
@@ -9081,11 +9081,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340106,
-              "title": "Love Island Australia: Unseen. Uncut.",
-              "release_date": "2026-10-26",
-              "poster_path": "/e6VN49hyQGuY5oQ1ZRQWX9aHhJ5.jpg",
-              "backdrop_path": "/b9PMHHHqyOjYIOCjA8Vb2QiYe1R.jpg"
+              "tmdb_id": 302118,
+              "title": "I Kill the Bear",
+              "release_date": "2026-11-06",
+              "poster_path": "/5EJycujPz6S8kkGowVzNfde2CQU.jpg",
+              "backdrop_path": "/hpkCZZIuWbmx9fD6bkesbGdeVuk.jpg"
             }
           ]
         }

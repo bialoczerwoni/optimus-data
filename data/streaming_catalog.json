@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T16:35:11Z",
+  "generated_at": "2026-12-18T16:14:31Z",
   "source": {
     "top10": "flixpatrol",
     "recently_added": "tmdb_discover"
@@ -16,6 +16,22 @@
           "recently_added": [
             {
               "media_type": "movie",
+              "tmdb_id": 1852796,
+              "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+              "release_date": "2026-12-18",
+              "poster_path": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+              "backdrop_path": "/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+            },
+            {
+              "media_type": "movie",
               "tmdb_id": 1831555,
               "title": "A Deadly Affair: The Pamela Smart Story",
               "release_date": "2026-12-16",
@@ -24,11 +40,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -40,11 +56,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1417487,
+              "title": "Chor Nikal Ke Bhaga 2",
+              "release_date": "2026-12-17",
+              "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+              "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -56,11 +88,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -72,11 +104,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -88,11 +120,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -104,11 +136,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -120,59 +152,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "tmdb_id": 338215,
+              "title": "The Riot",
               "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1866031,
               "title": "Sing: Holiday Dance-Off",
               "release_date": "2026-12-09",
-              "poster_path": "/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+              "poster_path": "/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
               "backdrop_path": "/5tjugOHNlHX3JHew207GG044nsJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1860352,
-              "title": "Jagun Jagun 2 (War of Warriors)",
-              "release_date": "2026-12-04",
-              "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-              "backdrop_path": "/6aDkKXC4dfyLzrtjGFhZcr174yF.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1824685,
-              "title": "Who Killed the Banker's Widow?",
-              "release_date": "2026-12-04",
-              "poster_path": "/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
-              "backdrop_path": "/iTlVguXADSNReHMrvHuYPXI03Pb.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -190,11 +190,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -206,11 +206,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -222,11 +222,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -238,11 +238,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -254,11 +254,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -270,11 +270,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -286,11 +286,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -302,11 +302,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -318,11 +318,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -330,15 +330,15 @@
               "title": "The Mosquito Bowl",
               "release_date": "2026-11-25",
               "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-              "backdrop_path": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
+              "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -356,11 +356,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -372,11 +372,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -388,11 +388,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -404,11 +404,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -420,11 +420,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -436,11 +436,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -452,11 +452,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -468,11 +468,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -484,27 +484,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1551025,
-              "title": "Guarding Stars",
-              "release_date": "2026-11-18",
-              "poster_path": "/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
-              "backdrop_path": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg"
+              "tmdb_id": 1384528,
+              "title": "O.M: Operation Mole",
+              "release_date": "2026-11-20",
+              "poster_path": "/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+              "backdrop_path": "/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -522,11 +522,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -538,11 +538,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -554,11 +554,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -570,11 +570,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -586,11 +586,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -602,11 +602,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -618,11 +618,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -630,15 +630,31 @@
               "title": "The Mosquito Bowl",
               "release_date": "2026-11-12",
               "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-              "backdrop_path": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
+              "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1375156,
+              "title": "Udta Teer",
+              "release_date": "2026-10-23",
+              "poster_path": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+              "backdrop_path": "/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -650,27 +666,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1512493,
-              "title": "LEGO Friends: Heartlake the Musical",
-              "release_date": "2026-10-16",
-              "poster_path": "/6PMMEU8eHSN0TlPG6koC8EEvavx.jpg",
-              "backdrop_path": "/AabTg6wBsygQYoyOqpbe6miWovJ.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -688,11 +688,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -704,11 +704,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -720,11 +720,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -736,11 +736,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -752,11 +752,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -768,11 +768,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -784,11 +784,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -800,11 +800,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -816,11 +816,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -832,11 +832,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -854,11 +854,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -870,11 +870,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -886,11 +886,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -902,11 +902,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -918,11 +918,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -931,6 +931,22 @@
               "release_date": "2026-11-24",
               "poster_path": "/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
               "backdrop_path": "/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
+              "release_date": "2026-12-09",
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1505644,
+              "title": "ENE Repeat",
+              "release_date": "2026-11-20",
+              "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+              "backdrop_path": "/emoRIi1MdtinzkHBGxCZoQRmRh.jpg"
             },
             {
               "media_type": "tvshow",
@@ -969,7 +985,7 @@
               "tmdb_id": 336108,
               "title": "Grifters",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
               "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
@@ -987,22 +1003,6 @@
               "release_date": "2026-12-05",
               "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
               "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1733518,
-              "title": "Bouma",
-              "release_date": "2026-11-13",
-              "poster_path": "/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
-              "backdrop_path": "/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             }
           ]
         },
@@ -1020,11 +1020,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1036,11 +1036,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1417487,
+              "title": "Chor Nikal Ke Bhaga 2",
+              "release_date": "2026-12-17",
+              "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+              "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -1052,11 +1068,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -1068,11 +1084,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1084,27 +1100,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1866031,
               "title": "Sing: Holiday Dance-Off",
               "release_date": "2026-12-09",
-              "poster_path": "/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+              "poster_path": "/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
               "backdrop_path": "/5tjugOHNlHX3JHew207GG044nsJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "tmdb_id": 338215,
+              "title": "The Riot",
               "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -1116,11 +1132,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1132,11 +1148,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -1148,27 +1164,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1811599,
-              "title": "Tyson Fury",
-              "release_date": "2026-11-27",
-              "poster_path": "/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
-              "backdrop_path": "/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             }
           ]
         },
@@ -1186,11 +1186,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1202,11 +1202,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -1218,11 +1218,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1234,11 +1234,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -1250,11 +1250,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -1266,11 +1266,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1282,11 +1282,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -1298,11 +1298,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -1314,11 +1314,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1330,11 +1330,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -1352,11 +1352,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1368,11 +1368,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -1384,11 +1384,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1400,11 +1400,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -1416,11 +1416,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -1432,11 +1432,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1448,11 +1448,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -1464,11 +1464,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -1480,11 +1480,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1496,11 +1496,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -1518,11 +1518,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1534,11 +1534,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -1550,11 +1550,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1566,11 +1566,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -1582,11 +1582,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -1598,11 +1598,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1614,11 +1614,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -1630,11 +1630,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -1646,11 +1646,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1662,11 +1662,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -1684,11 +1684,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1700,11 +1700,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -1716,11 +1716,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1732,11 +1732,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -1744,15 +1744,15 @@
               "title": "The Mosquito Bowl",
               "release_date": "2026-11-25",
               "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-              "backdrop_path": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
+              "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -1764,11 +1764,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1780,11 +1780,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -1796,11 +1796,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -1812,11 +1812,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -1828,11 +1828,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -1850,11 +1850,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1866,11 +1866,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -1882,11 +1882,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1898,11 +1898,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -1914,11 +1914,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -1930,11 +1930,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1946,11 +1946,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -1962,11 +1962,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -1978,11 +1978,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -1994,11 +1994,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -2016,11 +2016,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2032,11 +2032,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -2048,11 +2048,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2064,11 +2064,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -2080,11 +2080,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -2096,11 +2096,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -2112,11 +2112,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -2128,11 +2128,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -2144,11 +2144,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2160,11 +2160,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -2182,11 +2182,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2198,11 +2198,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -2214,11 +2214,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2230,11 +2230,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -2246,11 +2246,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -2262,11 +2262,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -2278,11 +2278,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -2294,11 +2294,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -2310,11 +2310,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2326,11 +2326,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -2348,11 +2348,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2364,11 +2364,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -2380,11 +2380,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2396,11 +2396,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -2412,11 +2412,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -2428,11 +2428,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -2444,11 +2444,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -2460,11 +2460,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -2476,11 +2476,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2492,11 +2492,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -2514,11 +2514,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2530,11 +2530,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -2546,11 +2546,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2562,11 +2562,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -2578,11 +2578,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -2594,11 +2594,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -2610,11 +2610,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -2626,11 +2626,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -2642,11 +2642,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2658,11 +2658,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             }
           ]
         },
@@ -2680,11 +2680,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2696,11 +2696,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -2712,11 +2712,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -2728,11 +2728,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -2744,11 +2744,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -2760,11 +2760,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -2776,11 +2776,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 338215,
+              "title": "The Riot",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -2792,11 +2792,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             },
             {
               "media_type": "movie",
@@ -2808,11 +2808,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336108,
+              "title": "Grifters",
+              "release_date": "2026-12-09",
+              "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
             },
             {
               "media_type": "movie",
@@ -2824,11 +2824,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334629,
-              "title": "Love Is Blind: South Africa",
-              "release_date": "2026-12-04",
-              "poster_path": "/5vxweLB8xLb6QaQ2IUgH48gXOD4.jpg",
-              "backdrop_path": "/xCvO50KVYXvDCE4O0gIziUmJ4rW.jpg"
+              "tmdb_id": 302987,
+              "title": "Gift",
+              "release_date": "2026-12-05",
+              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
             }
           ]
         },
@@ -2846,11 +2846,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2862,11 +2862,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -2878,11 +2878,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2894,11 +2894,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -2910,11 +2910,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -2926,11 +2926,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -2942,11 +2942,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -2958,11 +2958,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -2974,11 +2974,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -2990,11 +2990,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -3012,11 +3012,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -3028,11 +3028,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
-              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
             },
             {
               "media_type": "movie",
@@ -3044,11 +3044,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 256726,
-              "title": "Tantara",
-              "release_date": "2026-12-11",
-              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -3060,11 +3060,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 270596,
-              "title": "The Murder of JonBen\u00e9t Ramsey",
-              "release_date": "2026-12-10",
-              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+              "backdrop_path": "/mb69g84NcQDeUCZi1twkas3XLi3.jpg"
             },
             {
               "media_type": "movie",
@@ -3076,11 +3076,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345207,
-              "title": "4U.dou",
-              "release_date": "2026-12-09",
-              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 344150,
+              "title": "Good Morning STARTO",
+              "release_date": "2026-12-14",
+              "poster_path": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
+              "backdrop_path": "/f6IhJfMq68RqEJd2eaWMBivbAR6.jpg"
             },
             {
               "media_type": "movie",
@@ -3092,11 +3092,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338215,
-              "title": "The Riot",
-              "release_date": "2026-12-09",
-              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
-              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
+              "tmdb_id": 256726,
+              "title": "Tantara",
+              "release_date": "2026-12-11",
+              "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+              "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg"
             },
             {
               "media_type": "movie",
@@ -3108,11 +3108,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336605,
-              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
-              "release_date": "2026-12-09",
-              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
-              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
+              "tmdb_id": 270596,
+              "title": "The Murder of JonBen\u00e9t Ramsey",
+              "release_date": "2026-12-10",
+              "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+              "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
             },
             {
               "media_type": "movie",
@@ -3124,11 +3124,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
+              "tmdb_id": 345207,
+              "title": "4U.dou",
               "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
+              "poster_path": "/czjjvC2jgQ8XzoABNw5LHoZsBrR.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -3140,11 +3140,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
+              "tmdb_id": 338215,
+              "title": "The Riot",
+              "release_date": "2026-12-09",
+              "poster_path": "/6MHTUpakQZwe0vY5ZvTv67YD8nP.jpg",
+              "backdrop_path": "/xQ3lWnRtFlrizPajc6R74IAy27V.jpg"
             },
             {
               "media_type": "movie",
@@ -3156,11 +3156,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
+              "tmdb_id": 336605,
+              "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+              "release_date": "2026-12-09",
+              "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+              "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
             }
           ]
         },
@@ -3170,11 +3170,59 @@
           "recently_added": [
             {
               "media_type": "movie",
+              "tmdb_id": 1417487,
+              "title": "Chor Nikal Ke Bhaga 2",
+              "release_date": "2026-12-17",
+              "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+              "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
+              "release_date": "2026-12-17",
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+            },
+            {
+              "media_type": "movie",
               "tmdb_id": 1802703,
               "title": "Rob Lowe: The Outsider",
               "release_date": "2026-11-24",
               "poster_path": "/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
               "backdrop_path": "/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
+              "release_date": "2026-12-17",
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1384528,
+              "title": "O.M: Operation Mole",
+              "release_date": "2026-11-20",
+              "poster_path": "/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+              "backdrop_path": "/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1505644,
+              "title": "ENE Repeat",
+              "release_date": "2026-11-19",
+              "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+              "backdrop_path": "/emoRIi1MdtinzkHBGxCZoQRmRh.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3205,7 +3253,7 @@
               "tmdb_id": 1655020,
               "title": "John Doe",
               "release_date": "2026-11-13",
-              "poster_path": "/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+              "poster_path": "/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
               "backdrop_path": "/nd9flg6MHtBYxzJ1hkuuJsdZVr0.jpg"
             },
             {
@@ -3279,54 +3327,6 @@
               "release_date": "2026-12-09",
               "poster_path": "/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
               "backdrop_path": "/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1402181,
-              "title": "Scene",
-              "release_date": "2026-11-06",
-              "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-              "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 336108,
-              "title": "Grifters",
-              "release_date": "2026-12-09",
-              "poster_path": "/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-              "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1802464,
-              "title": "Meethe Mein Kya Hai",
-              "release_date": "2026-10-30",
-              "poster_path": "/xTJYIPjyuCbkc7zEtfAFJfVDSV5.jpg",
-              "backdrop_path": "/5UkQUYXkG4iJH5Ova55lkxDPiCB.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 302987,
-              "title": "Gift",
-              "release_date": "2026-12-05",
-              "poster_path": "/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-              "backdrop_path": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1496785,
-              "title": "Aadarsha Kutumbam House No 47",
-              "release_date": "2026-10-30",
-              "poster_path": "/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-              "backdrop_path": "/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 340516,
-              "title": "The December Breeze",
-              "release_date": "2026-12-04",
-              "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-              "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg"
             }
           ]
         }
@@ -3340,6 +3340,22 @@
           "top_movies": [],
           "top_shows": [],
           "recently_added": [
+            {
+              "media_type": "movie",
+              "tmdb_id": 1882841,
+              "title": "Santa Claus Conquers the Martians",
+              "release_date": "2026-12-15",
+              "poster_path": "/xedxA5EewUNImxPXOKQNb9stOiZ.jpg",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 344608,
+              "title": "Holey Moley - Mini Golf Extreme",
+              "release_date": "2026-12-18",
+              "poster_path": "/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
+              "backdrop_path": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg"
+            },
             {
               "media_type": "movie",
               "tmdb_id": 1871500,
@@ -3483,22 +3499,6 @@
               "release_date": "2026-11-20",
               "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
               "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1517409,
-              "title": "Hollywood Hells",
-              "release_date": "2026-06-12",
-              "poster_path": "/ogouh8BbKHOuUDdWpKpuEbLjsWg.jpg",
-              "backdrop_path": "/yfb4k1xwuzENYkRTrokwrwsargx.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 314131,
-              "title": "MELANIA the Series",
-              "release_date": "2026-11-20",
-              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
-              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
             }
           ]
         },
@@ -3521,11 +3521,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345397,
-              "title": "A Team Called Spain: World Champions 2026",
-              "release_date": "2026-12-11",
-              "poster_path": "/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg",
-              "backdrop_path": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg"
+              "tmdb_id": 344608,
+              "title": "Holey Moley - Mini Golf Extreme",
+              "release_date": "2026-12-18",
+              "poster_path": "/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
+              "backdrop_path": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg"
             },
             {
               "media_type": "movie",
@@ -3537,6 +3537,54 @@
             },
             {
               "media_type": "tvshow",
+              "tmdb_id": 343243,
+              "title": "LOL: Kto si\u0119 \u015bmieje ostatni. \u015awi\u0119ta, \u015bwi\u0119ta!",
+              "release_date": "2026-12-18",
+              "poster_path": "/9wukIvreiCuiKJU4mV59WUQ8pTj.jpg",
+              "backdrop_path": "/kBWh7RxTcwrHaoiorHRRkyfk5YS.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1801245,
+              "title": "The Impossible Journey",
+              "release_date": "2026-11-21",
+              "poster_path": "/x0r0laznq9fnWHx4srTD0i6Jy6A.jpg",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 337372,
+              "title": "Eshref Tek",
+              "release_date": "2026-12-15",
+              "poster_path": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+              "backdrop_path": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1568060,
+              "title": "Perfect Liars",
+              "release_date": "2026-11-20",
+              "poster_path": "/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
+              "backdrop_path": "/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 345397,
+              "title": "A Team Called Spain: World Champions 2026",
+              "release_date": "2026-12-11",
+              "poster_path": "/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg",
+              "backdrop_path": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1131943,
+              "title": "Madden",
+              "release_date": "2026-11-18",
+              "poster_path": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+              "backdrop_path": "/lRsapglJZIyMfGl8oQyNASlZqDC.jpg"
+            },
+            {
+              "media_type": "tvshow",
               "tmdb_id": 258862,
               "title": "Sacred Jewel",
               "release_date": "2026-12-05",
@@ -3545,10 +3593,10 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1801245,
-              "title": "The Impossible Journey",
-              "release_date": "2026-11-21",
-              "poster_path": "/x0r0laznq9fnWHx4srTD0i6Jy6A.jpg",
+              "tmdb_id": 1829246,
+              "title": "Ed Byrne: Tragedy Plus Time",
+              "release_date": "2026-11-17",
+              "poster_path": "/yHhLOsubuKun9aQjVnFxH6v90s.jpg",
               "backdrop_path": ""
             },
             {
@@ -3561,11 +3609,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1568060,
-              "title": "Perfect Liars",
-              "release_date": "2026-11-20",
-              "poster_path": "/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-              "backdrop_path": "/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg"
+              "tmdb_id": 1771402,
+              "title": "1 in 2",
+              "release_date": "2026-11-13",
+              "poster_path": "/7hudlkH1rGKVaMR4phOKYPCfJX7.jpg",
+              "backdrop_path": "/8i0Zn97qutpzF3uylIxyMUkl4Ll.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3577,11 +3625,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1131943,
-              "title": "Madden",
-              "release_date": "2026-11-18",
-              "poster_path": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-              "backdrop_path": "/lRsapglJZIyMfGl8oQyNASlZqDC.jpg"
+              "tmdb_id": 1445172,
+              "title": "Dark Chocolate",
+              "release_date": "2026-12-11",
+              "poster_path": "/7EbyyzupVchdlo98HYHx1c17cKT.jpg",
+              "backdrop_path": "/aIXcdgeixGboexeao03FWslhqUG.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3593,11 +3641,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1829246,
-              "title": "Ed Byrne: Tragedy Plus Time",
-              "release_date": "2026-11-17",
-              "poster_path": "/yHhLOsubuKun9aQjVnFxH6v90s.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 1808411,
+              "title": "Magic in the Mundane",
+              "release_date": "2026-11-11",
+              "poster_path": "/1hv8eT3IZrOYzRN83fWvKTZ0eGR.jpg",
+              "backdrop_path": "/bISz8sM2Wa8wBwWitxFMNUMwRGM.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3609,38 +3657,6 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1771402,
-              "title": "1 in 2",
-              "release_date": "2026-11-13",
-              "poster_path": "/7hudlkH1rGKVaMR4phOKYPCfJX7.jpg",
-              "backdrop_path": "/8i0Zn97qutpzF3uylIxyMUkl4Ll.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 310209,
-              "title": "Nine to Six",
-              "release_date": "2026-11-25",
-              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1808411,
-              "title": "Magic in the Mundane",
-              "release_date": "2026-11-11",
-              "poster_path": "/1hv8eT3IZrOYzRN83fWvKTZ0eGR.jpg",
-              "backdrop_path": "/bISz8sM2Wa8wBwWitxFMNUMwRGM.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 171802,
-              "title": "Blade Runner 2099",
-              "release_date": "2026-11-24",
-              "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-              "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
-            },
-            {
-              "media_type": "movie",
               "tmdb_id": 1611767,
               "title": "Clashing Through the Snow",
               "release_date": "2026-11-23",
@@ -3649,27 +3665,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342696,
-              "title": "Plein",
-              "release_date": "2026-11-20",
-              "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
-              "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1830880,
-              "title": "Mallory Reimagined",
-              "release_date": "2026-11-09",
-              "poster_path": "/AqSkKwjuzKOTJkfTqZSqsCTY3iC.jpg",
-              "backdrop_path": "/uXx2v6iUh4ErPMnJYeK2lrmjoZX.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 338549,
-              "title": "Mascarade",
-              "release_date": "2026-11-20",
-              "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
-              "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
+              "tmdb_id": 310209,
+              "title": "Nine to Six",
+              "release_date": "2026-11-25",
+              "poster_path": "/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+              "backdrop_path": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
             }
           ]
         },
@@ -3699,6 +3699,22 @@
               "release_date": "2026-11-05",
               "poster_path": "/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
               "backdrop_path": "/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 344608,
+              "title": "Holey Moley - Mini Golf Extreme",
+              "release_date": "2026-12-18",
+              "poster_path": "/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
+              "backdrop_path": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1092934,
+              "title": "Ministry of Love",
+              "release_date": "2026-12-18",
+              "poster_path": "/1EnNejEmLL0JRCS5T0TC3xvis2P.jpg",
+              "backdrop_path": "/AgoQV31gcHH7GSzCag8OHU6arP4.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3835,22 +3851,6 @@
               "release_date": "2026-11-20",
               "poster_path": "/ejdbv5HCqwdLt0nOnsffOOGTjZO.jpg",
               "backdrop_path": "/sKtk0II2bGF5YXR0u7UfGZf4dix.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1727734,
-              "title": "Ali G: Who Iz I?",
-              "release_date": "2026-10-22",
-              "poster_path": "/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
-              "backdrop_path": "/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 338549,
-              "title": "Mascarade",
-              "release_date": "2026-11-20",
-              "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
-              "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
             }
           ]
         },
@@ -4119,11 +4119,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1519780,
-              "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-              "release_date": "2026-12-04",
-              "poster_path": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-              "backdrop_path": "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
+              "tmdb_id": 1876908,
+              "title": "Fortnite: Big Screen Showdown",
+              "release_date": "2026-12-08",
+              "poster_path": "/azaxJ4QzTlXUuS45lOTo9lr4MQK.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "tvshow",
@@ -4135,11 +4135,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1844859,
-              "title": "The Wonderful World of Disney: Holiday Spectacular",
-              "release_date": "2026-11-30",
-              "poster_path": "/AtNCnJYup5WMlNiEdzlikrMUkhb.jpg",
-              "backdrop_path": "/zVs6y185GCEXoVoimLGZD3Uu6f.jpg"
+              "tmdb_id": 1519780,
+              "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+              "release_date": "2026-12-04",
+              "poster_path": "/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+              "backdrop_path": "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4151,11 +4151,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1810889,
-              "title": "Disney Adventure: Charting a New Course",
-              "release_date": "2026-11-28",
-              "poster_path": "/iVZrSAPYzIzv25f3oKarOsCaG4V.jpg",
-              "backdrop_path": "/kH479S3dtN82lhlI5llVxy2qASs.jpg"
+              "tmdb_id": 1844859,
+              "title": "The Wonderful World of Disney: Holiday Spectacular",
+              "release_date": "2026-11-30",
+              "poster_path": "/AtNCnJYup5WMlNiEdzlikrMUkhb.jpg",
+              "backdrop_path": "/zVs6y185GCEXoVoimLGZD3Uu6f.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4167,11 +4167,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1594516,
-              "title": "Holiday Ever After: A Disney World Wish Come True",
+              "tmdb_id": 1810889,
+              "title": "Disney Adventure: Charting a New Course",
               "release_date": "2026-11-28",
-              "poster_path": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
-              "backdrop_path": "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg"
+              "poster_path": "/iVZrSAPYzIzv25f3oKarOsCaG4V.jpg",
+              "backdrop_path": "/kH479S3dtN82lhlI5llVxy2qASs.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4183,11 +4183,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1817736,
-              "title": "Dasher",
-              "release_date": "2026-11-27",
-              "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-              "backdrop_path": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg"
+              "tmdb_id": 1594516,
+              "title": "Holiday Ever After: A Disney World Wish Come True",
+              "release_date": "2026-11-28",
+              "poster_path": "/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+              "backdrop_path": "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4199,11 +4199,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1715686,
-              "title": "Mickey's Home Alone",
+              "tmdb_id": 1817736,
+              "title": "Dasher",
               "release_date": "2026-11-27",
-              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
+              "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+              "backdrop_path": "/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4215,11 +4215,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1596314,
-              "title": "Give Me the Ball!",
-              "release_date": "2026-11-20",
-              "poster_path": "/3c676NigenwRlT1VmW3do9IU5Hd.jpg",
-              "backdrop_path": "/3E7yiIPQDEETOBVYDzVDgbnUM0.jpg"
+              "tmdb_id": 1715686,
+              "title": "Mickey's Home Alone",
+              "release_date": "2026-11-27",
+              "poster_path": "/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+              "backdrop_path": "/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4231,11 +4231,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1804968,
-              "title": "The Pursuit: F1 ACADEMY",
-              "release_date": "2026-11-19",
-              "poster_path": "/uVTEtFV01czYnVziWoR1QfoW9Wu.jpg",
-              "backdrop_path": "/khCKvIwLKmqGKnTRbmz4guAm702.jpg"
+              "tmdb_id": 1596314,
+              "title": "Give Me the Ball!",
+              "release_date": "2026-11-20",
+              "poster_path": "/3c676NigenwRlT1VmW3do9IU5Hd.jpg",
+              "backdrop_path": "/3E7yiIPQDEETOBVYDzVDgbnUM0.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4791,11 +4791,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344143,
-              "title": "Greeking Out Minute Myths",
-              "release_date": "2026-11-20",
-              "poster_path": "",
-              "backdrop_path": ""
+              "tmdb_id": 343625,
+              "title": "Can You Hide... Shaq?",
+              "release_date": "2026-12-03",
+              "poster_path": "/wDnP3U6tFl6usoANrMmQFIM2CLJ.jpg",
+              "backdrop_path": "/v30wVFHnruIjsEQj6UKVLZnS6Kk.jpg"
             },
             {
               "media_type": "movie",
@@ -4807,11 +4807,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288120,
-              "title": "Vienna Game",
-              "release_date": "2026-11-18",
-              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
-              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
+              "tmdb_id": 344143,
+              "title": "Greeking Out Minute Myths",
+              "release_date": "2026-11-20",
+              "poster_path": "",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -4823,11 +4823,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 339503,
-              "title": "The Circle",
-              "release_date": "2026-11-17",
-              "poster_path": "/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
-              "backdrop_path": "/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg"
+              "tmdb_id": 288120,
+              "title": "Vienna Game",
+              "release_date": "2026-11-18",
+              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
             },
             {
               "media_type": "movie",
@@ -4839,11 +4839,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320507,
-              "title": "The Secret Lives of Mormon Wives: Orange County",
-              "release_date": "2026-11-12",
-              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
+              "tmdb_id": 339503,
+              "title": "The Circle",
+              "release_date": "2026-11-17",
+              "poster_path": "/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
+              "backdrop_path": "/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg"
             },
             {
               "media_type": "movie",
@@ -4855,11 +4855,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340321,
-              "title": "Style Wars",
-              "release_date": "2026-11-11",
-              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
-              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
+              "tmdb_id": 320507,
+              "title": "The Secret Lives of Mormon Wives: Orange County",
+              "release_date": "2026-11-12",
+              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
             },
             {
               "media_type": "movie",
@@ -4871,11 +4871,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340053,
-              "title": "Get Huge: Looksmaxxing to Death",
-              "release_date": "2026-11-10",
-              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
-              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
+              "tmdb_id": 340321,
+              "title": "Style Wars",
+              "release_date": "2026-11-11",
+              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
+              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
             },
             {
               "media_type": "movie",
@@ -4887,11 +4887,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 279246,
-              "title": "The Remarried Empress",
-              "release_date": "2026-11-03",
-              "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
-              "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
+              "tmdb_id": 340053,
+              "title": "Get Huge: Looksmaxxing to Death",
+              "release_date": "2026-11-10",
+              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
             },
             {
               "media_type": "movie",
@@ -4903,11 +4903,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334708,
-              "title": "Desperately Devoted",
-              "release_date": "2026-11-02",
-              "poster_path": "/oxYZkiHFTSvSecYcJU03tTJ1uuD.jpg",
-              "backdrop_path": "/7NZgezdhx8PJN6eqG8QA4Rpel0T.jpg"
+              "tmdb_id": 279246,
+              "title": "The Remarried Empress",
+              "release_date": "2026-11-03",
+              "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+              "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
             }
           ]
         },
@@ -6223,11 +6223,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 83533,
-              "title": "Avatar: Fire and Ash",
-              "release_date": "2025-12-17",
-              "poster_path": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
-              "backdrop_path": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg"
+              "tmdb_id": 1208348,
+              "title": "Rental Family",
+              "release_date": "2025-12-28",
+              "poster_path": "/A5lswNlytTUrnMWsuD0NFfhZlf3.jpg",
+              "backdrop_path": "/euoXeFAOt9o7yAWA9zGZk7DdZWZ.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7340,11 +7340,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 338502,
-              "title": "Mr & Mrs Office",
+              "tmdb_id": 288120,
+              "title": "Vienna Game",
               "release_date": "2026-11-18",
-              "poster_path": "/demMPIRzA47Px0NaNW0b1F9yxMq.jpg",
-              "backdrop_path": "/eCNrAXKwvW4p0KHOUN6gL1f2ycG.jpg"
+              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
             },
             {
               "media_type": "movie",
@@ -7356,11 +7356,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288120,
-              "title": "Vienna Game",
-              "release_date": "2026-11-18",
-              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
-              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
+              "tmdb_id": 339503,
+              "title": "The Circle",
+              "release_date": "2026-11-17",
+              "poster_path": "/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
+              "backdrop_path": "/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg"
             },
             {
               "media_type": "movie",
@@ -7372,11 +7372,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 339503,
-              "title": "The Circle",
-              "release_date": "2026-11-17",
-              "poster_path": "/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
-              "backdrop_path": "/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg"
+              "tmdb_id": 320507,
+              "title": "The Secret Lives of Mormon Wives: Orange County",
+              "release_date": "2026-11-12",
+              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
             },
             {
               "media_type": "movie",
@@ -7388,11 +7388,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341828,
-              "title": "Pushpaka Vimanam",
-              "release_date": "2026-11-12",
-              "poster_path": "/t2Ai3wpnCHzcM39DtRHRceH6VoM.jpg",
-              "backdrop_path": "/8ENGGYTSdF5t42BHzOrl57mlCnF.jpg"
+              "tmdb_id": 340321,
+              "title": "Style Wars",
+              "release_date": "2026-11-11",
+              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
+              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
             },
             {
               "media_type": "movie",
@@ -7404,11 +7404,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320507,
-              "title": "The Secret Lives of Mormon Wives: Orange County",
-              "release_date": "2026-11-12",
-              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
+              "tmdb_id": 344244,
+              "title": "Mother Knows Murder with Niecy Nash-Betts & Dia La Ren",
+              "release_date": "2026-11-10",
+              "poster_path": "/blOAThUGMLYPjkSgTh2hT2z0PrK.jpg",
+              "backdrop_path": "/ruT89BEu84p67coW3iLQxgzxPgS.jpg"
             }
           ]
         }
@@ -7793,11 +7793,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 980431,
-              "title": "Avatar Aang: The Last Airbender",
-              "release_date": "2026-07-26",
-              "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-              "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg"
+              "tmdb_id": 1204680,
+              "title": "Coyote vs. Acme",
+              "release_date": "2026-09-17",
+              "poster_path": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+              "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7809,11 +7809,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 950028,
-              "title": "The Invite",
-              "release_date": "2026-07-09",
-              "poster_path": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-              "backdrop_path": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg"
+              "tmdb_id": 980431,
+              "title": "Avatar Aang: The Last Airbender",
+              "release_date": "2026-07-26",
+              "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+              "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7825,11 +7825,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1368314,
-              "title": "Passenger",
-              "release_date": "2026-05-21",
-              "poster_path": "/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
-              "backdrop_path": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg"
+              "tmdb_id": 950028,
+              "title": "The Invite",
+              "release_date": "2026-07-09",
+              "poster_path": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+              "backdrop_path": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7841,11 +7841,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1515899,
-              "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
-              "release_date": "2026-05-07",
-              "poster_path": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
-              "backdrop_path": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg"
+              "tmdb_id": 1368314,
+              "title": "Passenger",
+              "release_date": "2026-05-21",
+              "poster_path": "/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
+              "backdrop_path": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7857,11 +7857,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1140521,
-              "title": "The Magic Faraway Tree",
-              "release_date": "2026-03-26",
-              "poster_path": "/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
-              "backdrop_path": "/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg"
+              "tmdb_id": 1515899,
+              "title": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+              "release_date": "2026-05-07",
+              "poster_path": "/zfFvltKHntGBupFuubx3r61v48e.jpg",
+              "backdrop_path": "/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7873,11 +7873,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 999136,
-              "title": "Do Not Enter",
-              "release_date": "2026-04-08",
-              "poster_path": "/8V2jpc1K8icNr0EScpqARyitXlc.jpg",
-              "backdrop_path": "/8zyQbsmMlXfLkcctjNz5YZZwpkw.jpg"
+              "tmdb_id": 1140521,
+              "title": "The Magic Faraway Tree",
+              "release_date": "2026-03-26",
+              "poster_path": "/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
+              "backdrop_path": "/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7889,11 +7889,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1327690,
-              "title": "One Mile: Chapter Two",
-              "release_date": "2026-02-27",
-              "poster_path": "/3sjc9qXXmQoUWKQ3qIjS1nZaUJy.jpg",
-              "backdrop_path": "/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg"
+              "tmdb_id": 999136,
+              "title": "Do Not Enter",
+              "release_date": "2026-04-08",
+              "poster_path": "/8V2jpc1K8icNr0EScpqARyitXlc.jpg",
+              "backdrop_path": "/8zyQbsmMlXfLkcctjNz5YZZwpkw.jpg"
             },
             {
               "media_type": "tvshow",
@@ -7905,11 +7905,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1159559,
-              "title": "Scream 7",
-              "release_date": "2026-02-26",
-              "poster_path": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
-              "backdrop_path": "/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg"
+              "tmdb_id": 1327690,
+              "title": "One Mile: Chapter Two",
+              "release_date": "2026-02-27",
+              "poster_path": "/3sjc9qXXmQoUWKQ3qIjS1nZaUJy.jpg",
+              "backdrop_path": "/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg"
             },
             {
               "media_type": "tvshow",
@@ -8517,7 +8517,7 @@
               "title": "It Gets Worse",
               "release_date": "2026-10-22",
               "poster_path": "/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-              "backdrop_path": "/c5nYh3atmgiUCpvVnS28lYxDopL.jpg"
+              "backdrop_path": "/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg"
             },
             {
               "media_type": "movie",
@@ -8699,7 +8699,7 @@
               "title": "It Gets Worse",
               "release_date": "2026-10-22",
               "poster_path": "/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-              "backdrop_path": "/c5nYh3atmgiUCpvVnS28lYxDopL.jpg"
+              "backdrop_path": "/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg"
             },
             {
               "media_type": "movie",
@@ -8824,7 +8824,7 @@
               "tmdb_id": 1279493,
               "title": "The Get Out",
               "release_date": "2026-10-29",
-              "poster_path": "/zlkeH0s7dDxcnuPcHBqAyXFUxqN.jpg",
+              "poster_path": "/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
               "backdrop_path": "/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg"
             },
             {
@@ -8865,7 +8865,7 @@
               "title": "It Gets Worse",
               "release_date": "2026-10-22",
               "poster_path": "/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-              "backdrop_path": "/c5nYh3atmgiUCpvVnS28lYxDopL.jpg"
+              "backdrop_path": "/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg"
             },
             {
               "media_type": "movie",

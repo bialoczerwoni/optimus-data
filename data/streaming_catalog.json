@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T18:01:04Z",
+  "generated_at": "2026-12-30T20:39:07Z",
   "source": {
     "top10": "flixpatrol",
     "recently_added": "tmdb_discover"
@@ -24,11 +24,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/qdAaZ50hRAmOtxfAuusm6z1div3.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -40,11 +40,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -56,11 +56,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -72,11 +72,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -84,15 +84,15 @@
               "title": "Revenge",
               "release_date": "2026-12-23",
               "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-              "backdrop_path": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg"
+              "backdrop_path": "/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -104,27 +104,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1852796,
               "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
               "release_date": "2026-12-18",
-              "poster_path": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+              "poster_path": "/3NmO22neqRXF0HK2VmgRMBr2RP7.jpg",
               "backdrop_path": "/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -136,11 +136,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -152,11 +152,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -168,11 +168,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -190,27 +190,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -222,11 +222,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -238,11 +238,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342320,
-              "title": "Les cam\u00e9ras cach\u00e9es de Fran\u00e7ois Damiens",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/xkux17nmOc18QkkTbxwxyzyz7MT.jpg",
-              "backdrop_path": "/taM3T5PGHTN997AesrA0K6Zj71Z.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -254,11 +254,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342320,
+              "title": "Les cam\u00e9ras cach\u00e9es de Fran\u00e7ois Damiens",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/xkux17nmOc18QkkTbxwxyzyz7MT.jpg",
+              "backdrop_path": "/taM3T5PGHTN997AesrA0K6Zj71Z.jpg"
             },
             {
               "media_type": "movie",
@@ -270,11 +270,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -286,11 +286,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -302,11 +302,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -318,11 +318,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -334,11 +334,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             }
           ]
         },
@@ -356,11 +356,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -372,11 +372,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -388,11 +388,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -404,27 +404,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -436,11 +436,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -452,11 +452,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -468,11 +468,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -484,11 +484,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -500,11 +500,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -522,11 +522,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -538,11 +538,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -554,11 +554,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -570,11 +570,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -586,11 +586,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -602,11 +602,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -618,11 +618,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -634,11 +634,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -650,11 +650,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -666,11 +666,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -688,11 +688,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -704,11 +704,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -720,11 +720,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -736,11 +736,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -752,11 +752,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -768,11 +768,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -781,6 +781,22 @@
               "release_date": "2026-10-02",
               "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
               "backdrop_path": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg"
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1748404,
+              "title": "Always Yours, Never Mine",
+              "release_date": "2026-10-22",
+              "poster_path": "/sDAbgrVhhdQxkPQwtBWpGhVtJ5b.jpg",
+              "backdrop_path": "/b30BEsc6z7sni9AtkHAL1WuxkYP.jpg"
             },
             {
               "media_type": "tvshow",
@@ -821,22 +837,6 @@
               "release_date": "2026-12-17",
               "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
               "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1522689,
-              "title": "Why Did I Get Married Again?",
-              "release_date": "2026-09-09",
-              "poster_path": "/bryabj342aiJaPirbcxMdS6Tde6.jpg",
-              "backdrop_path": "/lJYniNRM2i9wXnfWVHOB4PxygFZ.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -854,11 +854,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -870,27 +870,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -902,11 +902,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -918,11 +918,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -934,11 +934,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -950,11 +950,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -966,11 +966,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -982,11 +982,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -998,11 +998,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -1020,11 +1020,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -1036,11 +1036,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -1052,11 +1052,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -1068,11 +1068,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -1084,11 +1084,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -1100,11 +1100,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -1116,11 +1116,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1132,11 +1132,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -1148,11 +1148,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1164,11 +1164,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-              "backdrop_path": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -1186,11 +1186,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -1202,11 +1202,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -1218,11 +1218,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -1234,11 +1234,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342320,
-              "title": "Les cam\u00e9ras cach\u00e9es de Fran\u00e7ois Damiens",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/xkux17nmOc18QkkTbxwxyzyz7MT.jpg",
-              "backdrop_path": "/taM3T5PGHTN997AesrA0K6Zj71Z.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -1250,11 +1250,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342320,
+              "title": "Les cam\u00e9ras cach\u00e9es de Fran\u00e7ois Damiens",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/xkux17nmOc18QkkTbxwxyzyz7MT.jpg",
+              "backdrop_path": "/taM3T5PGHTN997AesrA0K6Zj71Z.jpg"
             },
             {
               "media_type": "movie",
@@ -1266,11 +1266,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -1282,11 +1282,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -1298,11 +1298,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1314,11 +1314,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -1330,11 +1330,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -1352,11 +1352,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -1368,11 +1368,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -1384,27 +1384,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -1416,11 +1416,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -1432,11 +1432,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -1448,11 +1448,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1464,11 +1464,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -1480,11 +1480,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1496,11 +1496,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-              "backdrop_path": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -1518,11 +1518,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -1534,11 +1534,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -1550,11 +1550,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -1566,11 +1566,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -1582,11 +1582,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -1598,11 +1598,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -1614,27 +1614,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -1646,11 +1646,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -1662,11 +1662,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-              "backdrop_path": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -1684,11 +1684,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -1700,11 +1700,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -1716,11 +1716,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -1732,11 +1732,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -1748,11 +1748,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -1764,11 +1764,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -1780,11 +1780,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -1796,11 +1796,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -1812,11 +1812,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -1828,11 +1828,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -2182,11 +2182,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -2198,11 +2198,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -2214,11 +2214,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -2230,11 +2230,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -2246,11 +2246,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -2262,11 +2262,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -2278,11 +2278,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2294,11 +2294,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -2310,11 +2310,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2326,11 +2326,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-              "backdrop_path": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -2348,11 +2348,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -2364,11 +2364,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -2380,11 +2380,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -2396,11 +2396,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -2412,11 +2412,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -2428,11 +2428,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -2444,11 +2444,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2460,11 +2460,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -2476,11 +2476,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -2492,11 +2492,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-              "backdrop_path": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -2514,11 +2514,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -2530,11 +2530,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -2542,15 +2542,15 @@
               "title": "Revenge",
               "release_date": "2026-12-23",
               "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-              "backdrop_path": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg"
+              "backdrop_path": "/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -2562,11 +2562,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -2578,11 +2578,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -2594,11 +2594,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -2610,11 +2610,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -2626,11 +2626,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2642,11 +2642,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -2658,11 +2658,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -2680,11 +2680,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -2696,27 +2696,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -2728,11 +2728,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -2744,11 +2744,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -2760,11 +2760,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -2776,11 +2776,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -2792,11 +2792,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2808,11 +2808,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -2824,11 +2824,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -2846,11 +2846,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 341099,
-              "title": "Spirit Circle",
-              "release_date": "2026-12-27",
-              "poster_path": "/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
-              "backdrop_path": "/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -2862,11 +2862,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 341099,
+              "title": "Spirit Circle",
+              "release_date": "2026-12-27",
+              "poster_path": "/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
+              "backdrop_path": "/gn7bORUapl81t5VJvv756yNp8jT.jpg"
             },
             {
               "media_type": "movie",
@@ -2878,11 +2878,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -2894,11 +2894,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -2910,11 +2910,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -2926,11 +2926,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -2942,11 +2942,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -2958,11 +2958,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -2974,11 +2974,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -2990,11 +2990,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         },
@@ -3012,11 +3012,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -3028,11 +3028,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -3044,11 +3044,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -3060,27 +3060,27 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
               "tmdb_id": 1588626,
               "title": "In a Holidaze",
               "release_date": "2026-12-02",
-              "poster_path": "/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+              "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
               "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -3092,11 +3092,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -3108,11 +3108,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -3124,11 +3124,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -3140,11 +3140,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             },
             {
               "media_type": "movie",
@@ -3156,11 +3156,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344150,
-              "title": "Good Morning STARTO",
-              "release_date": "2026-12-14",
-              "poster_path": "/79Bk1YTqENlkjgUmXIHxhKlvFf9.jpg",
-              "backdrop_path": "/h1hltfmwkPpxlUTF864QNrETA5c.jpg"
+              "tmdb_id": 331822,
+              "title": "Sunshine Girls",
+              "release_date": "2026-12-15",
+              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
             }
           ]
         },
@@ -3178,11 +3178,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346145,
-              "title": "Chasing Shadows",
-              "release_date": "2026-12-18",
-              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
-              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
+              "tmdb_id": 344317,
+              "title": "High Korea: Under the Influence",
+              "release_date": "2026-12-29",
+              "poster_path": "/7U0oJPyDN4kyhm8zN9JCrWVERmT.jpg",
+              "backdrop_path": "/4d524wEgiA1uSOJCEinwf5XlVHi.jpg"
             },
             {
               "media_type": "movie",
@@ -3194,11 +3194,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344510,
-              "title": "Million Dollar Secret: Mexico",
+              "tmdb_id": 346145,
+              "title": "Chasing Shadows",
               "release_date": "2026-12-18",
-              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
-              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
+              "poster_path": "/w0qqXwenaq8C162CU1GXaMk9ywm.jpg",
+              "backdrop_path": "/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg"
             },
             {
               "media_type": "movie",
@@ -3210,11 +3210,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342511,
-              "title": "Raising the Cannons",
+              "tmdb_id": 344510,
+              "title": "Million Dollar Secret: Mexico",
               "release_date": "2026-12-18",
-              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
+              "poster_path": "/mbGs7PIX5tgor8FCRZBc6l5zBBC.jpg",
+              "backdrop_path": "/cpUPXsazI0qThSRNopm0QA8726V.jpg"
             },
             {
               "media_type": "movie",
@@ -3226,11 +3226,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340391,
-              "title": "Chiranjeevi's Megaverse",
+              "tmdb_id": 342511,
+              "title": "Raising the Cannons",
               "release_date": "2026-12-18",
-              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
-              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
+              "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+              "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg"
             },
             {
               "media_type": "movie",
@@ -3242,11 +3242,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 330808,
-              "title": "Beyond Society",
+              "tmdb_id": 340391,
+              "title": "Chiranjeevi's Megaverse",
               "release_date": "2026-12-18",
-              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
-              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
+              "poster_path": "/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+              "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg"
             },
             {
               "media_type": "movie",
@@ -3258,11 +3258,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 305520,
-              "title": "Living the Dream",
+              "tmdb_id": 330808,
+              "title": "Beyond Society",
               "release_date": "2026-12-18",
-              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
-              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
+              "poster_path": "/q4CmCelhSWuT41JT9XBMgbHP8b2.jpg",
+              "backdrop_path": "/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg"
             },
             {
               "media_type": "movie",
@@ -3274,11 +3274,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320759,
-              "title": "Hide and See!",
-              "release_date": "2026-12-17",
-              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
-              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
+              "tmdb_id": 305520,
+              "title": "Living the Dream",
+              "release_date": "2026-12-18",
+              "poster_path": "/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+              "backdrop_path": "/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg"
             },
             {
               "media_type": "movie",
@@ -3290,11 +3290,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 289729,
-              "title": "Unaccustomed Earth",
+              "tmdb_id": 320759,
+              "title": "Hide and See!",
               "release_date": "2026-12-17",
-              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
+              "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+              "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg"
             },
             {
               "media_type": "movie",
@@ -3306,11 +3306,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 283220,
-              "title": "Quiztopia",
+              "tmdb_id": 289729,
+              "title": "Unaccustomed Earth",
               "release_date": "2026-12-17",
-              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
+              "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+              "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg"
             },
             {
               "media_type": "movie",
@@ -3322,11 +3322,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 331822,
-              "title": "Sunshine Girls",
-              "release_date": "2026-12-15",
-              "poster_path": "/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-              "backdrop_path": "/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg"
+              "tmdb_id": 283220,
+              "title": "Quiztopia",
+              "release_date": "2026-12-17",
+              "poster_path": "/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+              "backdrop_path": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg"
             }
           ]
         }
@@ -3342,27 +3342,11 @@
           "recently_added": [
             {
               "media_type": "movie",
-              "tmdb_id": 1871500,
-              "title": "Ignition",
-              "release_date": "2026-12-11",
-              "poster_path": "/pCNMgNq7ZXkSx0M3fLIIsN49fiJ.jpg",
-              "backdrop_path": ""
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 344608,
-              "title": "Holey Moley - Minigolf Extreme",
-              "release_date": "2026-12-18",
-              "poster_path": "/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
-              "backdrop_path": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg"
-            },
-            {
-              "media_type": "movie",
-              "tmdb_id": 1874093,
-              "title": "Janeane Garofalo: With Further Ado",
-              "release_date": "2026-12-04",
-              "poster_path": "/uXc63LKAGjsYco8j6wemweuDNX6.jpg",
-              "backdrop_path": "/fxcgSL7fxyEbfUxr78yUCMxJLBQ.jpg"
+              "tmdb_id": 1879724,
+              "title": "ROSAL\u00cdA, The LUX Tour - Live from Miami",
+              "release_date": "2026-12-24",
+              "poster_path": "/xb4Qjfet96epOyYMhmzrkuCMuBH.jpg",
+              "backdrop_path": "/bySPgZf3Nbl1trSbIideYgwaasq.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3374,11 +3358,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1479018,
-              "title": "Art of Murder",
-              "release_date": "2026-12-03",
-              "poster_path": "/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg",
-              "backdrop_path": "/nmuha4Sy83jR01FdeKUBgNPXnFo.jpg"
+              "tmdb_id": 1871500,
+              "title": "Ignition",
+              "release_date": "2026-12-11",
+              "poster_path": "/pCNMgNq7ZXkSx0M3fLIIsN49fiJ.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "tvshow",
@@ -3390,11 +3374,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1771940,
-              "title": "Yes, Christmas",
-              "release_date": "2026-12-02",
-              "poster_path": "/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
-              "backdrop_path": "/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg"
+              "tmdb_id": 1874093,
+              "title": "Janeane Garofalo: With Further Ado",
+              "release_date": "2026-12-04",
+              "poster_path": "/uXc63LKAGjsYco8j6wemweuDNX6.jpg",
+              "backdrop_path": "/fxcgSL7fxyEbfUxr78yUCMxJLBQ.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3406,11 +3390,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1137888,
-              "title": "The Man with the Bag",
-              "release_date": "2026-12-02",
-              "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-              "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
+              "tmdb_id": 1479018,
+              "title": "Art of Murder",
+              "release_date": "2026-12-03",
+              "poster_path": "/ysRgGnsEhzCLjV9bBNtDxQU1lze.jpg",
+              "backdrop_path": "/nmuha4Sy83jR01FdeKUBgNPXnFo.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3422,11 +3406,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1780163,
-              "title": "I'm Chris Hansen",
-              "release_date": "2026-12-01",
-              "poster_path": "/iKehD0pp1TGIQPGNisE9jGO3uaT.jpg",
-              "backdrop_path": "/oRUeBoTHz623vu0x33wFxWxFa4x.jpg"
+              "tmdb_id": 1771940,
+              "title": "Yes, Christmas",
+              "release_date": "2026-12-02",
+              "poster_path": "/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
+              "backdrop_path": "/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3438,11 +3422,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1853649,
-              "title": "Amphibi-Man",
-              "release_date": "2026-11-27",
-              "poster_path": "/55Q6y76f1ODvq9XWxAWRgpvQ5Y7.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 1137888,
+              "title": "The Man with the Bag",
+              "release_date": "2026-12-02",
+              "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+              "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3454,11 +3438,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1450342,
-              "title": "Bhogi",
-              "release_date": "2026-11-27",
-              "poster_path": "/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
-              "backdrop_path": "/4osberDmqjznGiwm6jjaw9AXejw.jpg"
+              "tmdb_id": 1780163,
+              "title": "I'm Chris Hansen",
+              "release_date": "2026-12-01",
+              "poster_path": "/iKehD0pp1TGIQPGNisE9jGO3uaT.jpg",
+              "backdrop_path": "/oRUeBoTHz623vu0x33wFxWxFa4x.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3470,10 +3454,10 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1801857,
-              "title": "A Memorable Christmas",
-              "release_date": "2026-11-26",
-              "poster_path": "/ApU5R6CbVpM8ZALGkGf15GbkQ7H.jpg",
+              "tmdb_id": 1853649,
+              "title": "Amphibi-Man",
+              "release_date": "2026-11-27",
+              "poster_path": "/55Q6y76f1ODvq9XWxAWRgpvQ5Y7.jpg",
               "backdrop_path": ""
             },
             {
@@ -3486,11 +3470,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1517409,
-              "title": "Hollywood Hells",
-              "release_date": "2026-06-12",
-              "poster_path": "/ogouh8BbKHOuUDdWpKpuEbLjsWg.jpg",
-              "backdrop_path": "/yfb4k1xwuzENYkRTrokwrwsargx.jpg"
+              "tmdb_id": 1450342,
+              "title": "Bhogi",
+              "release_date": "2026-11-27",
+              "poster_path": "/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
+              "backdrop_path": "/4osberDmqjznGiwm6jjaw9AXejw.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3499,6 +3483,22 @@
               "release_date": "2026-11-20",
               "poster_path": "/gdDUz1FqDDN2criezLPyQ3j0qdu.jpg",
               "backdrop_path": "/1J4KaCuH7w0xYiEdXz9P8ePxO89.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1801857,
+              "title": "A Memorable Christmas",
+              "release_date": "2026-11-26",
+              "poster_path": "/ApU5R6CbVpM8ZALGkGf15GbkQ7H.jpg",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "tvshow",
+              "tmdb_id": 314131,
+              "title": "MELANIA the Series",
+              "release_date": "2026-11-20",
+              "poster_path": "/75uNmW51SXsljGTFpNuH464eW4r.jpg",
+              "backdrop_path": "/ithzPRYsTWy5umOK9rSbTAiDGat.jpg"
             }
           ]
         },
@@ -3521,11 +3521,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344608,
-              "title": "Holey Moley - Minigolf Extreme",
+              "tmdb_id": 343243,
+              "title": "LOL: Kto si\u0119 \u015bmieje ostatni. \u015awi\u0119ta, \u015bwi\u0119ta!",
               "release_date": "2026-12-18",
-              "poster_path": "/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
-              "backdrop_path": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg"
+              "poster_path": "/vbW1L8NrB8jxUZsDidj3LdLmiu1.jpg",
+              "backdrop_path": "/87rbBsAKQnVczoXoOqfDMIxvvBq.jpg"
             },
             {
               "media_type": "movie",
@@ -3537,11 +3537,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 343243,
-              "title": "LOL: Kto si\u0119 \u015bmieje ostatni. \u015awi\u0119ta, \u015bwi\u0119ta!",
+              "tmdb_id": 296244,
+              "title": "Frisco King",
               "release_date": "2026-12-18",
-              "poster_path": "/vbW1L8NrB8jxUZsDidj3LdLmiu1.jpg",
-              "backdrop_path": "/87rbBsAKQnVczoXoOqfDMIxvvBq.jpg"
+              "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+              "backdrop_path": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg"
             },
             {
               "media_type": "movie",
@@ -3553,11 +3553,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 296244,
-              "title": "Frisco King",
-              "release_date": "2026-12-18",
-              "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-              "backdrop_path": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg"
+              "tmdb_id": 337372,
+              "title": "Eshref Tek",
+              "release_date": "2026-12-15",
+              "poster_path": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+              "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg"
             },
             {
               "media_type": "movie",
@@ -3569,11 +3569,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 337372,
-              "title": "Eshref Tek",
-              "release_date": "2026-12-15",
-              "poster_path": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-              "backdrop_path": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg"
+              "tmdb_id": 345397,
+              "title": "A Team Called Spain: World Champions 2026",
+              "release_date": "2026-12-11",
+              "poster_path": "/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg",
+              "backdrop_path": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg"
             },
             {
               "media_type": "movie",
@@ -3585,11 +3585,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345397,
-              "title": "A Team Called Spain: World Champions 2026",
+              "tmdb_id": 255834,
+              "title": "Garfield",
               "release_date": "2026-12-11",
-              "poster_path": "/z2xdFVVu1ispNt1xGpCOBA7Il04.jpg",
-              "backdrop_path": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg"
+              "poster_path": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+              "backdrop_path": "/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg"
             },
             {
               "media_type": "movie",
@@ -3601,11 +3601,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 255834,
-              "title": "Garfield",
-              "release_date": "2026-12-11",
-              "poster_path": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-              "backdrop_path": "/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg"
+              "tmdb_id": 258862,
+              "title": "Sacred Jewel",
+              "release_date": "2026-12-05",
+              "poster_path": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+              "backdrop_path": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg"
             },
             {
               "media_type": "movie",
@@ -3617,11 +3617,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 258862,
-              "title": "Sacred Jewel",
-              "release_date": "2026-12-05",
-              "poster_path": "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-              "backdrop_path": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg"
+              "tmdb_id": 336787,
+              "title": "Quiz from God",
+              "release_date": "2026-12-04",
+              "poster_path": "/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg",
+              "backdrop_path": "/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg"
             },
             {
               "media_type": "movie",
@@ -3633,11 +3633,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 336787,
-              "title": "Quiz from God",
-              "release_date": "2026-12-04",
-              "poster_path": "/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg",
-              "backdrop_path": "/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg"
+              "tmdb_id": 344635,
+              "title": "Hurdadan Alt\u0131na: Gizli Garajlar",
+              "release_date": "2026-12-03",
+              "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
+              "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
             },
             {
               "media_type": "movie",
@@ -3649,11 +3649,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344635,
-              "title": "Hurdadan Alt\u0131na: Gizli Garajlar",
-              "release_date": "2026-12-03",
-              "poster_path": "/iTZRI9BBFPVCXYI2KmhnK79HCDi.jpg",
-              "backdrop_path": "/nqMabgHOofJv9Ev801Is7c06Hl0.jpg"
+              "tmdb_id": 346017,
+              "title": "The Legend of King Arthur",
+              "release_date": "2026-12-01",
+              "poster_path": "/auvvfAlaQPOuDQsIdEzIUBPVyhi.jpg",
+              "backdrop_path": "/oQ8w4LyjP9UUT9yK9KJ5vE3pa7p.jpg"
             },
             {
               "media_type": "movie",
@@ -3661,15 +3661,15 @@
               "title": "Clashing Through the Snow",
               "release_date": "2026-11-23",
               "poster_path": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-              "backdrop_path": "/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg"
+              "backdrop_path": "/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg"
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 346017,
-              "title": "The Legend of King Arthur",
-              "release_date": "2026-12-01",
-              "poster_path": "/auvvfAlaQPOuDQsIdEzIUBPVyhi.jpg",
-              "backdrop_path": "/oQ8w4LyjP9UUT9yK9KJ5vE3pa7p.jpg"
+              "tmdb_id": 337600,
+              "title": "The Boy Who Stole Billions",
+              "release_date": "2026-11-30",
+              "poster_path": "/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+              "backdrop_path": "/8GqWyegGMrMfno6uX4puAJGfzBO.jpg"
             }
           ]
         },
@@ -3702,11 +3702,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344155,
-              "title": "5 Points",
-              "release_date": "2026-12-28",
-              "poster_path": "/mycTJcuxFjpKKwkeQuI2Dh9596l.jpg",
-              "backdrop_path": "/ipWc6sNuhDe2l2ij0L7PkQOOinS.jpg"
+              "tmdb_id": 283502,
+              "title": "The Triplets",
+              "release_date": "2026-12-30",
+              "poster_path": "/t3A6Lgk6tDZhQSVsO2qZJugKznd.jpg",
+              "backdrop_path": "/sLTVf8YvinLpyHBHeoGO5UGFhmB.jpg"
             },
             {
               "media_type": "movie",
@@ -3718,11 +3718,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344608,
-              "title": "Holey Moley - Minigolf Extreme",
-              "release_date": "2026-12-18",
-              "poster_path": "/4GK1xEYgucGelHlzJgFw3xoLGF9.jpg",
-              "backdrop_path": "/bZrfLRjMGrDCQyPzjiQ2PnNoKlW.jpg"
+              "tmdb_id": 344155,
+              "title": "5 Points",
+              "release_date": "2026-12-28",
+              "poster_path": "/mycTJcuxFjpKKwkeQuI2Dh9596l.jpg",
+              "backdrop_path": "/ipWc6sNuhDe2l2ij0L7PkQOOinS.jpg"
             },
             {
               "media_type": "movie",
@@ -3810,7 +3810,7 @@
               "title": "Clashing Through the Snow",
               "release_date": "2026-11-23",
               "poster_path": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-              "backdrop_path": "/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg"
+              "backdrop_path": "/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3942,11 +3942,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1843479,
-              "title": "Kanzen Mitchaku Dokyumentar\u012b \"Gojira -0.0\" Yamazaki Takashi, Sekai o Odoroka Seta Sonosakihe.",
-              "release_date": "2026-11-27",
-              "poster_path": "/5OALTQ965DL3ZBGdGaW1qIKBZAO.jpg",
-              "backdrop_path": "/sG1Ug8pGUJr8CVklzYuwg6DQARu.jpg"
+              "tmdb_id": 1587351,
+              "title": "Summer High",
+              "release_date": "2026-11-29",
+              "poster_path": "/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
+              "backdrop_path": "/17s3t5aBef5UdmXfhT4022inUeM.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3958,11 +3958,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1852352,
-              "title": "Hinomaru Brothers",
-              "release_date": "2026-11-24",
-              "poster_path": "/7Vx4XLTHjGGQhLPUU34OhL8wFKa.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 1843479,
+              "title": "Kanzen Mitchaku Dokyumentar\u012b \"Gojira -0.0\" Yamazaki Takashi, Sekai o Odoroka Seta Sonosakihe.",
+              "release_date": "2026-11-27",
+              "poster_path": "/5OALTQ965DL3ZBGdGaW1qIKBZAO.jpg",
+              "backdrop_path": "/sG1Ug8pGUJr8CVklzYuwg6DQARu.jpg"
             },
             {
               "media_type": "tvshow",
@@ -3974,11 +3974,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1768182,
-              "title": "Dot to Dot: Will I Be Single Forever?",
-              "release_date": "2026-10-23",
-              "poster_path": "/dhUYJLfDCvgzT0HckZjrgQCpqzH.jpg",
-              "backdrop_path": "/oBOstsSYIPmQXaimp1YyLyZQUwo.jpg"
+              "tmdb_id": 1852352,
+              "title": "Hinomaru Brothers",
+              "release_date": "2026-11-24",
+              "poster_path": "/7Vx4XLTHjGGQhLPUU34OhL8wFKa.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "tvshow",
@@ -3990,11 +3990,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1801537,
-              "title": "\u3057\u30fc\u3063\u3002",
-              "release_date": "2026-10-05",
-              "poster_path": "/6DL5spXu2kPmv7ivTX8ZZcRe6qV.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 1768182,
+              "title": "Dot to Dot: Will I Be Single Forever?",
+              "release_date": "2026-10-23",
+              "poster_path": "/dhUYJLfDCvgzT0HckZjrgQCpqzH.jpg",
+              "backdrop_path": "/oBOstsSYIPmQXaimp1YyLyZQUwo.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4006,11 +4006,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1740791,
-              "title": "Sameo",
-              "release_date": "2026-07-22",
-              "poster_path": "/8InOHEPhYtRaxAoLJo4EsAmupet.jpg",
-              "backdrop_path": "/1MEE8M1Xb9BeqCOfZboDfIL8YHm.jpg"
+              "tmdb_id": 1801537,
+              "title": "\u3057\u30fc\u3063\u3002",
+              "release_date": "2026-10-05",
+              "poster_path": "/6DL5spXu2kPmv7ivTX8ZZcRe6qV.jpg",
+              "backdrop_path": ""
             },
             {
               "media_type": "tvshow",
@@ -4022,11 +4022,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1659338,
-              "title": "SHIBOYUGI: Playing Death Games to Put Food on the Table - 44: CLOUDY BEACH",
-              "release_date": "2026-07-10",
-              "poster_path": "/iZzmLbVaNTKsCgDwXEtpGRGoytz.jpg",
-              "backdrop_path": "/wEArA15wjHybHLKrj9ySVTY2Rck.jpg"
+              "tmdb_id": 1437396,
+              "title": "Your Mother Your Mother Your Mother",
+              "release_date": "2026-12-30",
+              "poster_path": "/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+              "backdrop_path": "/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4038,11 +4038,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1659389,
-              "title": "One Piece Heroines",
-              "release_date": "2026-07-05",
-              "poster_path": "/mrONQ5gkWIVSf3hp5n6w7qoK2oN.jpg",
-              "backdrop_path": "/hUkFUI5wKYAihLOks7RVU0TfzUS.jpg"
+              "tmdb_id": 1740791,
+              "title": "Sameo",
+              "release_date": "2026-07-22",
+              "poster_path": "/8InOHEPhYtRaxAoLJo4EsAmupet.jpg",
+              "backdrop_path": "/1MEE8M1Xb9BeqCOfZboDfIL8YHm.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4054,11 +4054,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1718366,
-              "title": "Riakoi First Love",
-              "release_date": "2026-06-19",
-              "poster_path": "/9GWvY0UveC6D84aV6QTLSk4nSYq.jpg",
-              "backdrop_path": ""
+              "tmdb_id": 1659338,
+              "title": "SHIBOYUGI: Playing Death Games to Put Food on the Table - 44: CLOUDY BEACH",
+              "release_date": "2026-07-10",
+              "poster_path": "/iZzmLbVaNTKsCgDwXEtpGRGoytz.jpg",
+              "backdrop_path": "/wEArA15wjHybHLKrj9ySVTY2Rck.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4111,11 +4111,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344555,
-              "title": "Who Knew a Card Could Do This?",
-              "release_date": "2026-12-18",
-              "poster_path": "/9rxIaGHL1HEFAfDxscvoqzEZAwJ.jpg",
-              "backdrop_path": "/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg"
+              "tmdb_id": 343816,
+              "title": "Animal Oddballs",
+              "release_date": "2026-12-26",
+              "poster_path": "/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg",
+              "backdrop_path": "/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg"
             },
             {
               "media_type": "movie",
@@ -4127,11 +4127,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345099,
-              "title": "90 Day Diaries: Sleigh the Holidays",
-              "release_date": "2026-12-06",
-              "poster_path": "/fGpiBpXZVQTRy85nZd6sCzitNyI.jpg",
-              "backdrop_path": "/oultVlxxsztAfuszF5mxHIsJLp2.jpg"
+              "tmdb_id": 344555,
+              "title": "Who Knew a Card Could Do This?",
+              "release_date": "2026-12-18",
+              "poster_path": "/9rxIaGHL1HEFAfDxscvoqzEZAwJ.jpg",
+              "backdrop_path": "/2mIHTRYjrN6cNU47NcNHOzLZYGc.jpg"
             },
             {
               "media_type": "movie",
@@ -4143,6 +4143,22 @@
             },
             {
               "media_type": "tvshow",
+              "tmdb_id": 345099,
+              "title": "90 Day Diaries: Sleigh the Holidays",
+              "release_date": "2026-12-06",
+              "poster_path": "/fGpiBpXZVQTRy85nZd6sCzitNyI.jpg",
+              "backdrop_path": "/oultVlxxsztAfuszF5mxHIsJLp2.jpg"
+            },
+            {
+              "media_type": "movie",
+              "tmdb_id": 1886683,
+              "title": "Fortnite: 5 Challenges, 1 Mystery Chest",
+              "release_date": "2026-12-08",
+              "poster_path": "",
+              "backdrop_path": ""
+            },
+            {
+              "media_type": "tvshow",
               "tmdb_id": 342897,
               "title": "Ozzy Fox",
               "release_date": "2026-12-05",
@@ -4151,8 +4167,8 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1886683,
-              "title": "Fortnite: 5 Challenges, 1 Mystery Chest",
+              "tmdb_id": 1886676,
+              "title": "Fortnite: Doom Quests",
               "release_date": "2026-12-08",
               "poster_path": "",
               "backdrop_path": ""
@@ -4167,11 +4183,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1886676,
-              "title": "Fortnite: Doom Quests",
+              "tmdb_id": 1876908,
+              "title": "Fortnite: Big Screen Showdown",
               "release_date": "2026-12-08",
-              "poster_path": "",
-              "backdrop_path": ""
+              "poster_path": "/azaxJ4QzTlXUuS45lOTo9lr4MQK.jpg",
+              "backdrop_path": "/b4iMHzcHQtRKAbXglm28tkno6a8.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4183,11 +4199,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1876908,
-              "title": "Fortnite: Big Screen Showdown",
-              "release_date": "2026-12-08",
-              "poster_path": "/azaxJ4QzTlXUuS45lOTo9lr4MQK.jpg",
-              "backdrop_path": "/b4iMHzcHQtRKAbXglm28tkno6a8.jpg"
+              "tmdb_id": 1862389,
+              "title": "The Muppets Yule Log",
+              "release_date": "2026-12-04",
+              "poster_path": "/hOOs4iKct8IgfxhRw4F7gj9P8EY.jpg",
+              "backdrop_path": "/zzg4zcxeJcCqnEw7rzPl0aTrLru.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4199,11 +4215,11 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1862389,
-              "title": "The Muppets Yule Log",
+              "tmdb_id": 1519780,
+              "title": "Diary of a Wimpy Kid Christmas: The Getaway",
               "release_date": "2026-12-04",
-              "poster_path": "/hOOs4iKct8IgfxhRw4F7gj9P8EY.jpg",
-              "backdrop_path": "/zzg4zcxeJcCqnEw7rzPl0aTrLru.jpg"
+              "poster_path": "/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
+              "backdrop_path": "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
             },
             {
               "media_type": "tvshow",
@@ -4215,22 +4231,6 @@
             },
             {
               "media_type": "movie",
-              "tmdb_id": 1519780,
-              "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-              "release_date": "2026-12-04",
-              "poster_path": "/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
-              "backdrop_path": "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
-            },
-            {
-              "media_type": "tvshow",
-              "tmdb_id": 340419,
-              "title": "Cars That Changed History",
-              "release_date": "2026-10-29",
-              "poster_path": "/2hSV78mDwYPWOz7T1driWFZCXx5.jpg",
-              "backdrop_path": "/4C6ngOaRD1aQC4Ao7TZfWUwo4Iv.jpg"
-            },
-            {
-              "media_type": "movie",
               "tmdb_id": 1844859,
               "title": "The Wonderful World of Disney: Holiday Spectacular",
               "release_date": "2026-11-30",
@@ -4239,11 +4239,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334887,
-              "title": "The Mob",
-              "release_date": "2026-10-26",
-              "poster_path": "/p7Z3iK7g3ZEOm60h121fvtDmA3f.jpg",
-              "backdrop_path": "/jPah9SEWeBCXQwyKqoMdQp7tqci.jpg"
+              "tmdb_id": 340419,
+              "title": "Cars That Changed History",
+              "release_date": "2026-10-29",
+              "poster_path": "/2hSV78mDwYPWOz7T1driWFZCXx5.jpg",
+              "backdrop_path": "/4C6ngOaRD1aQC4Ao7TZfWUwo4Iv.jpg"
             }
           ]
         },
@@ -4427,11 +4427,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345210,
-              "title": "Overkill: What Happened to Todd Stermer?",
-              "release_date": "2026-12-09",
-              "poster_path": "/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
-              "backdrop_path": "/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg"
+              "tmdb_id": 343816,
+              "title": "Animal Oddballs",
+              "release_date": "2026-12-26",
+              "poster_path": "/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg",
+              "backdrop_path": "/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg"
             },
             {
               "media_type": "movie",
@@ -4443,11 +4443,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 342897,
-              "title": "Ozzy Fox",
-              "release_date": "2026-12-05",
-              "poster_path": "/q7xP1R89fH00YcjhCSAXvJtdTHq.jpg",
-              "backdrop_path": "/6x84jxg17BVn0VeQxWXObHlojbB.jpg"
+              "tmdb_id": 345210,
+              "title": "Overkill: What Happened to Todd Stermer?",
+              "release_date": "2026-12-09",
+              "poster_path": "/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
+              "backdrop_path": "/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg"
             },
             {
               "media_type": "movie",
@@ -4459,11 +4459,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 344143,
-              "title": "Greeking Out Minute Myths",
-              "release_date": "2026-11-20",
-              "poster_path": "",
-              "backdrop_path": ""
+              "tmdb_id": 342897,
+              "title": "Ozzy Fox",
+              "release_date": "2026-12-05",
+              "poster_path": "/q7xP1R89fH00YcjhCSAXvJtdTHq.jpg",
+              "backdrop_path": "/6x84jxg17BVn0VeQxWXObHlojbB.jpg"
             },
             {
               "media_type": "movie",
@@ -4475,11 +4475,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288120,
-              "title": "Vienna Game",
-              "release_date": "2026-11-18",
-              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
-              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
+              "tmdb_id": 344143,
+              "title": "Greeking Out Minute Myths",
+              "release_date": "2026-11-20",
+              "poster_path": "",
+              "backdrop_path": ""
             },
             {
               "media_type": "movie",
@@ -4491,11 +4491,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 339503,
-              "title": "The Circle",
-              "release_date": "2026-11-17",
-              "poster_path": "/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
-              "backdrop_path": "/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg"
+              "tmdb_id": 288120,
+              "title": "Vienna Game",
+              "release_date": "2026-11-18",
+              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
             },
             {
               "media_type": "movie",
@@ -4507,11 +4507,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320507,
-              "title": "The Secret Lives of Mormon Wives: Orange County",
-              "release_date": "2026-11-12",
-              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
+              "tmdb_id": 339503,
+              "title": "The Circle",
+              "release_date": "2026-11-17",
+              "poster_path": "/2y0LB12EE1QMu6nuFVgGjj6dVAb.jpg",
+              "backdrop_path": "/dwh5ZBvqyI4gK7ewSH2Zp5nuGPz.jpg"
             },
             {
               "media_type": "movie",
@@ -4523,11 +4523,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340321,
-              "title": "Style Wars",
-              "release_date": "2026-11-11",
-              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
-              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
+              "tmdb_id": 320507,
+              "title": "The Secret Lives of Mormon Wives: Orange County",
+              "release_date": "2026-11-12",
+              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
             },
             {
               "media_type": "movie",
@@ -4539,11 +4539,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340053,
-              "title": "Get Huge: Looksmaxxing to Death",
-              "release_date": "2026-11-10",
-              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
-              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
+              "tmdb_id": 340321,
+              "title": "Style Wars",
+              "release_date": "2026-11-11",
+              "poster_path": "/huoiVrSJAd5TqqRYKCCMVbyvxQe.jpg",
+              "backdrop_path": "/1TGswrKv75QTlwP0Q3pj9tBm4tm.jpg"
             },
             {
               "media_type": "movie",
@@ -4555,11 +4555,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 279246,
-              "title": "The Remarried Empress",
-              "release_date": "2026-11-03",
-              "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
-              "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
+              "tmdb_id": 340053,
+              "title": "Get Huge: Looksmaxxing to Death",
+              "release_date": "2026-11-10",
+              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
             },
             {
               "media_type": "movie",
@@ -4571,11 +4571,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334708,
-              "title": "Desperately Devoted",
-              "release_date": "2026-11-02",
-              "poster_path": "/oxYZkiHFTSvSecYcJU03tTJ1uuD.jpg",
-              "backdrop_path": "/7NZgezdhx8PJN6eqG8QA4Rpel0T.jpg"
+              "tmdb_id": 279246,
+              "title": "The Remarried Empress",
+              "release_date": "2026-11-03",
+              "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+              "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
             }
           ]
         },
@@ -6419,11 +6419,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 345210,
-              "title": "Overkill: What Happened to Todd Stermer?",
-              "release_date": "2026-12-09",
-              "poster_path": "/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
-              "backdrop_path": "/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg"
+              "tmdb_id": 343816,
+              "title": "Animal Oddballs",
+              "release_date": "2026-12-26",
+              "poster_path": "/aE1K5oMLprf5IjtHnB0tr9GoEs5.jpg",
+              "backdrop_path": "/dlMG8mNyWiRQHWfDx7rXL3pspZg.jpg"
             },
             {
               "media_type": "movie",
@@ -6435,11 +6435,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 288120,
-              "title": "Vienna Game",
-              "release_date": "2026-11-18",
-              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
-              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
+              "tmdb_id": 345210,
+              "title": "Overkill: What Happened to Todd Stermer?",
+              "release_date": "2026-12-09",
+              "poster_path": "/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
+              "backdrop_path": "/AgHgwB0Ma11LOaKuBRHXqKhOKax.jpg"
             },
             {
               "media_type": "movie",
@@ -6451,11 +6451,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 320507,
-              "title": "The Secret Lives of Mormon Wives: Orange County",
-              "release_date": "2026-11-12",
-              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
-              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
+              "tmdb_id": 288120,
+              "title": "Vienna Game",
+              "release_date": "2026-11-18",
+              "poster_path": "/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg",
+              "backdrop_path": "/hQ7pzPFt7HiwAnsTwTsUadwHu6A.jpg"
             },
             {
               "media_type": "movie",
@@ -6467,11 +6467,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340053,
-              "title": "Get Huge: Looksmaxxing to Death",
-              "release_date": "2026-11-10",
-              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
-              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
+              "tmdb_id": 320507,
+              "title": "The Secret Lives of Mormon Wives: Orange County",
+              "release_date": "2026-11-12",
+              "poster_path": "/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg",
+              "backdrop_path": "/5EHptJkOkxSUu03F9bqMUXMI4Co.jpg"
             },
             {
               "media_type": "movie",
@@ -6483,11 +6483,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 279246,
-              "title": "The Remarried Empress",
-              "release_date": "2026-11-03",
-              "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
-              "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
+              "tmdb_id": 340053,
+              "title": "Get Huge: Looksmaxxing to Death",
+              "release_date": "2026-11-10",
+              "poster_path": "/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+              "backdrop_path": "/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg"
             },
             {
               "media_type": "movie",
@@ -6499,11 +6499,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334708,
-              "title": "Desperately Devoted",
-              "release_date": "2026-11-02",
-              "poster_path": "/oxYZkiHFTSvSecYcJU03tTJ1uuD.jpg",
-              "backdrop_path": "/7NZgezdhx8PJN6eqG8QA4Rpel0T.jpg"
+              "tmdb_id": 279246,
+              "title": "The Remarried Empress",
+              "release_date": "2026-11-03",
+              "poster_path": "/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+              "backdrop_path": "/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
             },
             {
               "media_type": "movie",
@@ -6515,11 +6515,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 334887,
-              "title": "The Mob",
-              "release_date": "2026-10-26",
-              "poster_path": "/p7Z3iK7g3ZEOm60h121fvtDmA3f.jpg",
-              "backdrop_path": "/jPah9SEWeBCXQwyKqoMdQp7tqci.jpg"
+              "tmdb_id": 334708,
+              "title": "Desperately Devoted",
+              "release_date": "2026-11-02",
+              "poster_path": "/oxYZkiHFTSvSecYcJU03tTJ1uuD.jpg",
+              "backdrop_path": "/7NZgezdhx8PJN6eqG8QA4Rpel0T.jpg"
             },
             {
               "media_type": "movie",
@@ -6531,11 +6531,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 337609,
-              "title": "Swipe Right on the Devil",
-              "release_date": "2026-10-22",
-              "poster_path": "/oW8Bz7jYpJ6Z7IktvXMym9hdgci.jpg",
-              "backdrop_path": "/u0ySQwafNWcUswOSeHU5dGOn8sf.jpg"
+              "tmdb_id": 334887,
+              "title": "The Mob",
+              "release_date": "2026-10-26",
+              "poster_path": "/p7Z3iK7g3ZEOm60h121fvtDmA3f.jpg",
+              "backdrop_path": "/jPah9SEWeBCXQwyKqoMdQp7tqci.jpg"
             },
             {
               "media_type": "movie",
@@ -6547,11 +6547,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 275139,
-              "title": "Phony",
-              "release_date": "2026-10-20",
-              "poster_path": "/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
-              "backdrop_path": "/roUD5m2nj6k88azMFsiqBae29cr.jpg"
+              "tmdb_id": 337609,
+              "title": "Swipe Right on the Devil",
+              "release_date": "2026-10-22",
+              "poster_path": "/oW8Bz7jYpJ6Z7IktvXMym9hdgci.jpg",
+              "backdrop_path": "/u0ySQwafNWcUswOSeHU5dGOn8sf.jpg"
             },
             {
               "media_type": "movie",
@@ -6563,11 +6563,11 @@
             },
             {
               "media_type": "tvshow",
-              "tmdb_id": 340728,
-              "title": "MEGASTORM",
-              "release_date": "2026-10-13",
-              "poster_path": "/yp9acWngjqc90mevHPG97kb5T1o.jpg",
-              "backdrop_path": "/uzPfZrkwHvJ8g7Jxhxwg4hiKkql.jpg"
+              "tmdb_id": 275139,
+              "title": "Phony",
+              "release_date": "2026-10-20",
+              "poster_path": "/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+              "backdrop_path": "/roUD5m2nj6k88azMFsiqBae29cr.jpg"
             }
           ]
         },
@@ -7391,7 +7391,7 @@
               "tmdb_id": 338502,
               "title": "Mr & Mrs Office",
               "release_date": "2026-11-18",
-              "poster_path": "/6wj3vtHbh98HgNRfpm5EhBnbiRk.jpg",
+              "poster_path": "/demMPIRzA47Px0NaNW0b1F9yxMq.jpg",
               "backdrop_path": "/eCNrAXKwvW4p0KHOUN6gL1f2ycG.jpg"
             },
             {
@@ -7497,7 +7497,7 @@
               "title": "By Any Means",
               "release_date": "2026-09-04",
               "poster_path": "/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
-              "backdrop_path": "/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg"
+              "backdrop_path": "/mGzptfDkAw4yOdEfEQGz9na6kAV.jpg"
             },
             {
               "media_type": "tvshow",
@@ -9004,7 +9004,7 @@
               "tmdb_id": 342644,
               "title": "My Favorite Murder",
               "release_date": "2026-12-03",
-              "poster_path": "/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
+              "poster_path": "/iP0yhwxyEffevzUrUS1yqzKF0OF.jpg",
               "backdrop_path": "/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg"
             },
             {
